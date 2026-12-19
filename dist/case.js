@@ -11,6 +11,7 @@ const related=[[0,7,9],[0,9],[5,3,4],[4,8,0],[7,6],[6,4],[0,7]]
 const levels=['','证据不足或排斥','泛兴趣或回顾','具体好奇','意愿或条件咨询','具体计划或行动']
 const nav=[['overview','◈','任务总览','Overview'],['social','01','小红书评论','Comments'],['analysis','02','分析与五级筛选','Analyze'],['insights','03','需求画像','Audiences'],['studio','04','宣传方案','Marketing'],['dna','▧','博物馆知识库','Museum DNA'],['guide','?','操作指南','Guide']]
 let f={},pg=0,chosen=0,page
+try{chosen=Number(sessionStorage.getItem("nju-active"))||0;if(!articles[chosen])chosen=0}catch{}
 const btn=(label,act,primary=false)=>`<button data-act="${act}" class="${primary?'primary':''}">${e(label)}</button>`
 const title=(t,right='')=>`<div class="panel-title"><h3>${e(t)}</h3>${right}</div>`
 const tag=t=>`<span class="tag">${e(t)}</span>`
@@ -75,7 +76,7 @@ document.addEventListener('click',async ev=>{
  const k=ev.target.closest('[data-act]')?.dataset.act
  if(!k)return
  if(nav.some(n=>n[0]===k))return go(k)
- if(k.startsWith('article')){chosen=+k.slice(7);return go('studio')}
+ if(k.startsWith('article')){chosen=+k.slice(7);try{sessionStorage.setItem('nju-active',chosen)}catch{}return go('studio')}
  if(k.startsWith('group')){f.group=groups[+k.slice(5)];f.levels=[3,4,5].filter(l=>!f.levels?.length||f.levels.includes(l));return go('analysis')}
  if(k.startsWith('level')||k==='high'){f.levels=k==='high'?[3,4,5].filter(l=>!f.levels?.length||f.levels.includes(l)):[+k.slice(5)];return go('analysis')}
  if(k==='clear'){f={};pg=0;return render()}

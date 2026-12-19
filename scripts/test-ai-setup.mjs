@@ -23,7 +23,7 @@ try{
  config.localSetup=true;
  response=await request('/api/local-session',null,false,{'Sec-Fetch-Site':'cross-site'});assert.equal(response.status,403,'cross-site cannot read local operator token');
  response=await request('/api/local-session',null,false,{'Sec-Fetch-Site':'same-origin'});assert.equal(response.status,200);assert.equal((await response.json()).token,operator);
- response=await fetch(base+'/');assert.equal(response.status,200);assert.ok(response.headers.get('content-type').includes('text/html'));assert.ok((await response.text()).includes('workspace.js'));
+ response=await fetch(base+'/');assert.equal(response.status,200);assert.ok(response.headers.get('content-type').includes('text/html'));assert.ok((await response.text()).includes('case.js'));
  response=await fetch(base+'/.local/model-settings.dpapi');assert.equal(response.status,404,'credentials are never served as static assets');
  if(process.platform==='win32'){await saveModelSettings({...config,maxTokens:10000});const sealed=await readFile(join(dir,'model-settings.dpapi'),'utf8');assert.equal(sealed.includes(key),false);const fresh={dataDir:dir};assert.equal(await loadModelSettings(fresh),true);assert.equal(fresh.key,key);}
 }finally{await new Promise(r=>server.close(r));await rm(dir,{recursive:true,force:true});}
