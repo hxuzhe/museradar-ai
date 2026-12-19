@@ -30,7 +30,7 @@ globalThis.location={hash:'#studio',href:'https://hxuzhe.github.io/museradar-ai/
 globalThis.localStorage={getItem:key=>key==='museradar-workspace-v3'?JSON.stringify(saved):null,setItem:()=>{}};
 globalThis.document={querySelector:s=>s==='#app'?app:null,addEventListener:()=>{}};
 globalThis.window={addEventListener:()=>{}};
-await import('../dist/workspace.js?partial-campaign-test');
+await import('../dist/legacy-workspace.js?partial-campaign-test');
 assert.match(app.innerHTML,/另有 1 条待处理/);
 assert.match(app.innerHTML,/<button data-act="generate" class="primary" >/);
 assert.ok(!app.innerHTML.includes('必须完成或人工排除后再生成'));

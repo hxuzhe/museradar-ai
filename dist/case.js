@@ -27,10 +27,11 @@ function cards(a){return `<div class="casecards">${groups.map((g,i)=>{
  if(!list.length)return ''
  return `<section class="panel">${tag(list.length+' 条 · 其中南大相关 '+list.filter(r=>r.nj).length+' 条')}<h3>${g}</h3><p>${focus[i]}</p><blockquote>${e(list[0].text.slice(0,105))}</blockquote><p>选题关联馆藏 · ${names(related[i])}</p><div class="toolbar">${btn('查看评论','group'+i)}${btn('打开宣传方案','article'+i,true)}</div></section>`
 }).join('')||'<p>当前范围没有三级及以上评论，可清除筛选查看全部画像。</p>'}</div>`}
-function overview(a){return `<section class="hero"><div><span class="tag light">南京大学博物馆 · 小红书专题</span><h2>从观众的提问里，<br>找到下一篇选题。</h2><p>阅读原文，了解参观意愿，再为不同群体选择宣传文章。</p>${btn('查看评论分析 →','analysis',true)}</div><div class="radar-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><b>◈</b><span class="radar-label l1">评论证据</span><span class="radar-label l2">需求画像</span><span class="radar-label l3">宣传文章</span></div></section><div class="kpis">${[['范围内评论',a.length,'social'],['三级及以上',a.filter(r=>r.level>=3).length,'high'],['有效需求主题',groups.filter((_,i)=>members(a,i).length).length,'insights'],['全文库文章',articles.length,'studio']].map(([t,n,k])=>`<button class="kpi" data-act="${k}"><span>${t} ↗</span><strong>${n}</strong></button>`).join('')}</div>${Object.keys(f).length?btn('清除跨页筛选','clear'):''}<section class="panel">${title('参观需求分布','点击等级查看评论')}${levels.slice(1).map((l,i)=>{const n=a.filter(r=>r.level===i+1).length;return `<button class="barrow" data-act="level${i+1}">${i+1} 级 · ${l}<span><i style="width:${100*n/(a.length||1)}%;background:${['#dc6666','#dc6666','#edb43c','#edb43c','#009681'][i]}"></i></span>${n} 条</button>`}).join('')}</section>${cards(a)}`}
+function overview(a){return `<section class="hero"><div><span class="tag light">南京大学博物馆 · 小红书专题</span><h2>从观众的提问里，<br>找到下一篇选题。</h2><p>阅读原文，了解参观意愿，再为不同群体选择宣传文章。</p>${btn('开始分析 →','analysis',true)}</div><div class="radar-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><b>◈</b><span class="radar-label l1">评论证据</span><span class="radar-label l2">需求画像</span><span class="radar-label l3">宣传文章</span></div></section><div class="kpis">${[['范围内评论',a.length,'social'],['三级及以上',a.filter(r=>r.level>=3).length,'high'],['有效需求主题',groups.filter((_,i)=>members(a,i).length).length,'insights'],['全文库文章',articles.length,'studio']].map(([t,n,k])=>`<button class="kpi" data-act="${k}"><span>${t} ↗</span><strong>${n}</strong></button>`).join('')}</div>${Object.keys(f).length?btn('清除跨页筛选','clear'):''}<section class="panel">${title('参观需求分布','点击等级查看评论')}${levels.slice(1).map((l,i)=>{const n=a.filter(r=>r.level===i+1).length;return `<button class="barrow" data-act="level${i+1}">${i+1} 级 · ${l}<span><i style="width:${100*n/(a.length||1)}%;background:${['#dc6666','#dc6666','#edb43c','#edb43c','#009681'][i]}"></i></span>${n} 条</button>`}).join('')}</section>${cards(a)}`}
 function table(a){
+ const raw=page==='social'
  const max=Math.max(1,Math.ceil(a.length/25));pg=Math.min(pg,max-1)
- return `<section class="panel">${title('评论与判断依据',btn('导出筛选结果','export'))}<div class="table-wrap"><table><thead><tr><th>日期 / 编号</th><th>原始评论与笔记</th><th>需求 / 情绪</th><th>主题与依据</th></tr></thead><tbody>${a.slice(pg*25,pg*25+25).map(r=>`<tr><td>${r.date}<br>${r.id}<br>${tag(r.nj?'南大相关':'其他及未确认')}</td><td style="min-width:260px">${r.evidence?e(r.text).replace(e(r.evidence),()=>'<mark>'+e(r.evidence)+'</mark>'):e(r.text)}<p class="muted">笔记 ${r.note} · ${e(r.title||'无标题')}</p></td><td><span class="opportunity-score">${r.level} 级<span class="opportunity-bar ${r.level<3?'red':r.level<5?'yellow':'green'}"></span></span><br>${r.mood}</td><td style="min-width:165px">${tag(topic(r))}<p>${r.reason}</p>${e(r.tag)} ${r.ids.length?'提及 '+names(r.ids):''}</td></tr>`).join('')}</tbody></table></div>${a.length?'':'没有符合条件的评论。'}<div class="toolbar">${pg?btn('上一页','prev'):''} 第 ${pg+1} / ${max} 页 ${pg+1<max?btn('下一页','next'):''}</div></section>`}
+ return `<section class="panel">${title(raw?'原始评论':'评论与判断依据',btn('导出筛选结果','export'))}<div class="table-wrap"><table><thead><tr><th>日期 / 编号</th><th>原始评论与笔记</th>${raw?'':'<th>需求 / 情绪</th><th>主题与依据</th>'}</tr></thead><tbody>${a.slice(pg*25,pg*25+25).map(r=>`<tr><td>${r.date}<br>${r.id}<br>${tag(r.nj?'南大相关':'其他及未确认')}</td><td style="min-width:260px">${!raw&&r.evidence?e(r.text).replace(e(r.evidence),()=>'<mark>'+e(r.evidence)+'</mark>'):e(r.text)}<p class="muted">笔记 ${r.note} · ${e(r.title||'无标题')}</p></td>${raw?'':`<td><span class="opportunity-score">${r.level} 级<span class="opportunity-bar ${r.level<3?'red':r.level<5?'yellow':'green'}"></span></span><br>${r.mood}</td><td style="min-width:165px">${tag(topic(r))}<p>${r.reason}</p>${e(r.tag)} ${r.ids.length?'提及 '+names(r.ids):''}</td>`}</tr>`).join('')}</tbody></table></div>${a.length?'':'没有符合条件的评论。'}<div class="toolbar">${pg?btn('上一页','prev'):''} 第 ${pg+1} / ${max} 页 ${pg+1<max?btn('下一页','next'):''}</div></section>`}
 function studio(a){
  const i=chosen
  return `<section class="panel"><div class="toolbar">${groups.map((g,j)=>btn(g,'article'+j,i===j)).join('')}</div><p>${focus[i]} · 当前筛选中有 ${members(a,i).length} 条三级及以上评论。切换筛选不会改写文章。</p><p>关联馆藏 · ${names(related[i])}</p></section><section class="panel">${title('小红书 · 宣传长文',tag('第 '+(i+1)+' / 7 篇'))}<textarea id="copy" aria-label="文章正文"></textarea><div class="toolbar">${btn('复制全文','copy',true)}${btn('保存到本机','save')}${btn('导出文章','download')}${btn('恢复原稿','reset')}</div><p class="muted">编辑后请保存。发布前请核实展品状态、校园通行与开放时间。 <a href="https://museum.nju.edu.cn/" target="_blank" rel="noopener">馆方公告 ↗</a></p></section>`
@@ -38,13 +39,31 @@ function studio(a){
 function dna(){return `<section class="panel"><h2>${museum.name}</h2><p>${museum.address}</p><p>${museum.intro}</p><p>${museum.booking}</p><a href="${museum.sourceUrl}">馆方官网 ↗</a></section><div class="casecards">${resources.map(r=>`<section class="panel">${tag(r.era)}<h3>${r.name}</h3><p>${r.intro}</p><a href="${r.sourceUrl}" target="_blank" rel="noopener">馆藏资料 ↗</a></section>`).join('')}</div>`}
 const guide=`<section class="panel"><h2>从评论到宣传文章</h2><p>① 小红书评论收录 127 篇笔记下的 1,000 条精选评论，点击词云查看原句。样本经需求倾向初筛，不能估算整体受众比例。</p><p>② 分析页按等级、情绪、主题或时间筛选。结果由文本规则事先整理，黄色高亮显示判断线索，可能误判。分数反映发言时的意愿，不能当成到馆概率。</p><p>③ 需求画像仅统计三级及以上评论。每条取一个主要主题。南大相关由笔记与原文关键词识别，外馆讨论只作选题参考。直接匹配要求南大语境且原文提及藏品，文章关联馆藏为编辑推荐。</p><p>④ 点击群体下的「打开宣传方案」阅读对应文章。七篇原稿均可编辑、保存、复制及导出。草稿只保存于当前浏览器。</p><p>无需账号和模型。旧版工作空间与本案例分开，已有数据不被覆盖。</p></section>`
 
+let loading=false, loadTimer
+function loadResults(){
+ clearTimeout(loadTimer)
+ loading=filter().length>0
+ render()
+ if(loading)loadTimer=setTimeout(()=>{
+   loading=false
+   if(page==='analysis')render()
+ },1250)
+}
+function enter(){
+ clearTimeout(loadTimer)
+ loading=false
+ if(location.hash==='#analysis')loadResults()
+ else render()
+}
 function body(a){
+ if(page==='analysis'&&loading)return `<section class="panel result-load" role="status" aria-live="polite"><h3>正在加载 ${a.length} 条评论的分析结果</h3><div><i></i></div><p>需求等级 · 情绪 · 原文证据</p></section>`
+
  if(page==='overview')return overview(a)
  if(page==='studio')return studio(a)
  if(page==='guide')return guide
  if(page==='dna')return dna()
  if(page==='insights')return filters(a)+`<div class="notice">当前范围中 ${a.filter(r=>r.level>=3).length} 条三级及以上评论，归为 ${groups.filter((_,i)=>members(a,i).length).length} 类需求。外馆样本仅供选题参考。</div>`+cards(a)
- return filters(a)+(page==='social'?`<section class="panel">${title('小红书 · 评论词云',btn('查看分析','analysis',true))}${a.length?cloudSVG(countWords(a).words):'暂无关键词'}</section>`:scoreGuide()+`<div class="notice">按评论当时的表达分级，点击「需求画像」查看三级及以上主题。 ${btn('需求画像 →','insights')}</div>`)+table(a)
+ return filters(a)+(page==='social'?`<section class="panel">${title('小红书 · 评论词云',btn('开始分析 · '+a.length+' 条','analysis',true))}${a.length?cloudSVG(countWords(a).words):'暂无关键词'}</section>`: `<section class="panel">${title('已加载 '+a.length+' 条分析结果',btn('重新加载','reload'))}</section>`+scoreGuide()+`<div class="notice">按评论当时的表达分级，点击「需求画像」查看三级及以上主题。 ${btn('需求画像 →','insights')}</div>`)+table(a)
 }
 const key=()=>'nju-article-v1-'+chosen
 function render(){
@@ -54,7 +73,7 @@ function render(){
  if(page==='studio'){$('#copy').value=articles[chosen];try{$('#copy').value=localStorage.getItem(key())??articles[chosen]}catch{}}
 }
 function go(p){pg=0;if(p===page)render();else location.hash=p;scrollTo(0,0)}
-onhashchange=()=>{pg=0;render();scrollTo(0,0)}
+onhashchange=()=>{pg=0;enter();scrollTo(0,0)}
 function notify(t){$('#toast').textContent=t;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2500)}
 function download(name,text){const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)}
 document.addEventListener('change',ev=>{
@@ -75,6 +94,7 @@ document.addEventListener('click',async ev=>{
  if(link){ev.preventDefault();f.q=link.dataset.cloudWord;return go('analysis')}
  const k=ev.target.closest('[data-act]')?.dataset.act
  if(!k)return
+ if(k==='reload')return loadResults()
  if(nav.some(n=>n[0]===k))return go(k)
  if(k.startsWith('article')){chosen=+k.slice(7);try{sessionStorage.setItem('nju-active',chosen)}catch{}return go('studio')}
  if(k.startsWith('group')){f.group=groups[+k.slice(5)];f.levels=[3,4,5].filter(l=>!f.levels?.length||f.levels.includes(l));return go('analysis')}
@@ -89,4 +109,4 @@ document.addEventListener('click',async ev=>{
  if(k==='reset'&&confirm('用原稿替换本机草稿？')){localStorage.removeItem(key());render()}
  }catch{$('#copy').select();notify('浏览器限制了此操作，请手动复制或导出')}
 })
-render()
+enter()
