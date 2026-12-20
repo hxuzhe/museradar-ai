@@ -1,0 +1,61 @@
+name: Update Museum Frontier Feed
+
+on:
+  schedule:
+    # 每天北京时间 09:00 自动抓取最新博物馆前沿展览、学术研究与权威发言
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest museum frontier & authority items
+        run: node scripts/fetch-frontier.mjs
+
+      - name: Verify static build
+        run: npm run build
+
+      - name: Commit updated frontier-data.json if changed
+        run: |
+          if ! git diff --quiet dist/frontier-data.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dist/frontier-data.json
+            git commit -m "chore(radar): auto-update museum frontier feed"
+            git push
+          else
+            echo "No changes in dist/frontier-data.json"
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
