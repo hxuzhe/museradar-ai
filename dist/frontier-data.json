@@ -1,0 +1,325 @@
+{
+  "updatedAt": "2026-12-19T19:24:48.409Z",
+  "liveSourcesSucceeded": 4,
+  "totalSources": 5,
+  "items": [
+    {
+      "cat": "前沿展览",
+      "date": "2026-01",
+      "source": "上海博物馆 / 国家文物局官网",
+      "title": "上海博物馆《世界树之巅：美洲古代文明大展》与 6,000㎡ 沉浸式 VR 空间",
+      "summary": "继古埃及大展后，上博 2026 年汇聚超千件中南美洲文物，首次腾出整座人民广场馆打造单一文明 IP，并配套《雨林探秘：玛雅大冒险》《飞越马丘比丘》两场 VR 沉浸式体验。",
+      "kws": "世界树之巅 美洲古代文明 上海博物馆 沉浸式 VR 特展 玛雅 印加",
+      "url": "http://www.ncha.gov.cn/art/2026/1/31/art_723_201035.html"
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-02",
+      "source": "中博热搜榜 · 全国热门展览推介",
+      "title": "中博热搜榜爆款双样本：国博《双星耀世》与苏州吴文化博物馆《纹章九州》",
+      "summary": "头部大馆以三星堆—金沙超级 IP 领跑，而地方馆吴文化博物馆凭借《纹章九州——中国古代的纹饰和纹样》跻身全国热搜前列，证明中小馆以精致母题切入同样能出圈。",
+      "kws": "三星堆 金沙 双星耀世 纹章九州 吴文化博物馆 苏州 爆款 展览 热搜榜",
+      "url": "https://exp.taoart.com/exponent/exhibit/rank-list.htm"
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-05-18",
+      "source": "国家文物局指导 · 中国博物馆协会",
+      "title": "第二十三届（2025年度）全国博物馆十大陈列展览精品推介名单揭晓",
+      "summary": "2026 年国际博物馆日中国主会场正式公布全国十大陈列展览精品，集中呈现当代中国博物馆在叙事结构、跨界合作与中小馆在地表达上的最高策展水准。",
+      "kws": "十大陈列展览精品 2026 国际博物馆日 策展 获奖 国家文物局",
+      "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14634"
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-01",
+      "source": "上海博物馆东馆 · 跨界与书画大展",
+      "title": "文学与书画双线突破：《从莎士比亚到 J.K. 罗琳》&《八大山人诞辰 400 周年大展》",
+      "summary": "上博携手英国国家肖像馆首次推出 82 位英国作家肖像与手迹展（含《哈利·波特》注释手稿），岁末更集结全球 20 余家机构呈现史上最大规模八大山人书画展。",
+      "kws": "八大山人 莎士比亚 哈利波特 上海博物馆 书画 文学 跨界 展览",
+      "url": "https://www.jfdaily.com/news/detail?id=1059141"
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-11-24",
+      "source": "中国国家博物馆 × 全国科技名词委",
+      "title": "2026 年度博物馆学学科前沿热词正式发布（八大前沿方向）",
+      "summary": "“中小博物馆提升、联结世界的桥梁、藏品规范管理、数字策展、出片式观展、博物馆沉浸式叙事、数字孪生博物馆、博物馆疗愈”入选，标志着学界从“以物为中心”加速转向“以观众体验为中心”。",
+      "kws": "博物馆学 前沿热词 数字策展 博物馆疗愈 出片式观展 沉浸式叙事 数字孪生 国博 研究",
+      "url": "https://www.chnmuseum.cn/zx/gbxw/202611/t20261124_283670.shtml"
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-03-18",
+      "source": "《中国博物馆》编辑部（国家级核心期刊）",
+      "title": "《中国博物馆》2026 前沿议题：十五五博物馆高质量发展、社会价值评估与智慧博物馆",
+      "summary": "明确 2026 年核心学术选题方向：博物馆社会责任与观众价值评估、藏品保护管理、运营机制创新、智慧博物馆新技术应用以及“联结世界的桥梁”学理阐释。",
+      "kws": "中国博物馆 期刊 论文 学术研究 价值评估 智慧博物馆 十五五",
+      "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=29&contentId=14529"
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-07-06",
+      "source": "全球前沿案例 · DATALAND（洛杉矶）",
+      "title": "全球首座 AI 艺术博物馆「DATALAND」开幕：观众心跳与体温实时参与生成展陈",
+      "summary": "首展《机器梦想：雨林》引入生物传感手环与生态数据实时运算，使展厅画面与香氛随观众生理节律动态变化，探索 AI 从“辅助工具”迈向“与观众共创活展厅”的国际前沿。",
+      "kws": "AI 人工智能 数字策展 沉浸式 DATALAND 互动 艺术博物馆 前沿",
+      "url": "https://www.harpersbazaar.com/tw/life/trips/a71541521/dataland-refik-anadol-machine-dreams-rainforest/"
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026",
+      "source": "中国博物馆协会 · 学术研讨会",
+      "title": "文博界 AI 应用前沿共识：严守学术伦理边界，警惕“技术炫技”，坚持人机协同",
+      "summary": "针对生成式 AI 进入策展与社教一线，学界提出“AI 拓宽听觉与草稿效率、专业馆员掌握学术终审权”的人机协同原则，避免脱离藏品语境的算法幻觉。",
+      "kws": "AI 伦理 生成式人工智能 数字策展 人机协同 技术炫技 学术规范",
+      "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=11&contentId=14440"
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-10-20",
+      "source": "国家文物局副局长 邓超 · 国新办新闻发布会",
+      "title": "“十五五”启动《全国中小博物馆提升计划》，推动 6,000 余座中小馆系统赋能",
+      "summary": "明确通过政策倾斜、区域大馆带小馆与轻量化工具下沉，使中小博物馆从“边缘补缺”转向“系统赋能”，补齐公共文化服务体系短板。",
+      "kws": "中小博物馆提升 十五五 邓超 国家文物局 6000 权威发言 系统赋能 政策",
+      "url": "https://xinwen.bjd.com.cn/content/s6ad72cabe4b039a8e2f28f90.html"
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-05-11",
+      "source": "国家文物局 · 2026 国际博物馆日新闻发布会",
+      "title": "2026 国际博物馆日中国主会场权威发布：以精品联展与在地社教回应“联结世界的桥梁”",
+      "summary": "国家文物局在国新办发布会上强调，要通过省市馆联动办展与特色社会教育活动，让不同层级的博物馆都能成为普通人平等享有的公共文化空间。",
+      "kws": "国家文物局 新闻发布会 权威发言 国际博物馆日 联结世界的桥梁 联展 社教",
+      "url": "http://www.scio.gov.cn/xwfb/bwxwfb/gbwfbh/wwj/202605/t20260514_989165.html"
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-01-28",
+      "source": "上海博物馆馆长 褚晓波 · 新年展览发布会",
+      "title": "上博馆长褚晓波：再造“史诗级”超级大展，以全球视野与沉浸式叙事回应观展热潮",
+      "summary": "提出继古埃及文明大展之后，通过《世界树之巅》等 18 场年度特展与 VR 沉浸体验，贯通古今、融汇中西，持续把“为一个展奔赴一座城”的热度转化为文化深度。",
+      "kws": "褚晓波 上海博物馆 权威发言 馆长 世界树之巅 沉浸式 大展",
+      "url": "https://www.jfdaily.com/news/detail?id=1059141"
+    },
+    {
+      "cat": "行业新动向",
+      "date": "2026-05-18",
+      "source": "国际博物馆协会（ICOM） / 国家文物局",
+      "title": "2026 国际博物馆日主题“联结世界的桥梁”与全国 7,188 座备案馆新格局",
+      "summary": "2026 年 5·18 公布全国备案博物馆已达 7,188 座（超 91% 免费开放），年办展 4.5 万个、接待观众 15.6 亿人次，中小馆差异化突围成为行业核心命题。",
+      "kws": "联结世界的桥梁 7188 备案博物馆 ICOM 国际博物馆日 行业数据",
+      "url": "https://www.chinamuseum.org.cn/cma/detailss.html?id=18&contentId=14564"
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-15",
+      "source": "Sohu（自动抓取）",
+      "title": "从校园观云到博物馆策展，上海小学生这样学气象 - Sohu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rl",
+      "kws": "前沿展览 从校园观云到博物馆策展，上海小学生这样学气象 - Sohu Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rlo2bFN1RGZnMG8xc1hrUGt0bFFPNnZmby1IYlU3RWR5TnY3OWdldTR2UjBrR1lRVFZhSUtHMWl3WXRXNg?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-15",
+      "source": "华声在线（自动抓取）",
+      "title": "多件海外文物首次亮相中国 湖南省博物馆“地球之灵——世界玉文化展”开幕 - 华声在线",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE92blYwZ3RTS043MF9iU3JhekZoelR4dFVVLXk3bElXbS1MR2VnWUc3M2NQQXE0VHBTSHdhUWJVOWpfYUotUnRySDJFcTdhOXdRYS",
+      "kws": "前沿展览 多件海外文物首次亮相中国 湖南省博物馆“地球之灵——世界玉文化展”开幕 - 华声在线 华声在线",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92blYwZ3RTS043MF9iU3JhekZoelR4dFVVLXk3bElXbS1MR2VnWUc3M2NQQXE0VHBTSHdhUWJVOWpfYUotUnRySDJFcTdhOXdRYS1PS3ZzNDdMSkw0XzVr?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-16",
+      "source": "上观新闻（自动抓取）",
+      "title": "别让长期陈列在文博艺术展馆中“隐身” - 上观新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HNmVqSklPUGl4QU1PRzFVTGlmallfQ2pWMHRvaTdDRHRLT1ZBN2dpR0xNOEpva3lMWGl4VnZfWWdjZ1ZoWmJsWFVUcGxDUTJ3LX",
+      "kws": "前沿展览 别让长期陈列在文博艺术展馆中“隐身” - 上观新闻 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HNmVqSklPUGl4QU1PRzFVTGlmallfQ2pWMHRvaTdDRHRLT1ZBN2dpR0xNOEpva3lMWGl4VnZfWWdjZ1ZoWmJsWFVUcGxDUTJ3LXhGNzNWRVFxUEpf?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-15",
+      "source": "红网（自动抓取）",
+      "title": "湘博重磅特展 “地球之灵” 开启预展 超多海外文物首次来到中国 - 红网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOUx0cXktTUFkT2VuLU0tMVdYTkxJZmxCbU5NakVSSlY1X2tQWTV0VVpnNmZZWlhGa05ONXR0Y2pnQ0w0dnZmYUZkeHBldjY3QS",
+      "kws": "前沿展览 湘博重磅特展 “地球之灵” 开启预展 超多海外文物首次来到中国 - 红网 红网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOUx0cXktTUFkT2VuLU0tMVdYTkxJZmxCbU5NakVSSlY1X2tQWTV0VVpnNmZZWlhGa05ONXR0Y2pnQ0w0dnZmYUZkeHBldjY3QS1qVDBLUHFHVUtjREVfTzNMc3BlR2M?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-16",
+      "source": "中国网（自动抓取）",
+      "title": "香港故宫文化博物馆\"云光万里\"特展启幕 - 中国网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pejJUYTBOZ09HSHJybG01QkFIU0plQmloYlN6SG1KR1pNdlVyZlcybngzeG4xS3BwdlhBVUNSZTFpNVFNdTJnb25KeEFmRDNCVk",
+      "kws": "前沿展览 香港故宫文化博物馆\"云光万里\"特展启幕 - 中国网 中国网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pejJUYTBOZ09HSHJybG01QkFIU0plQmloYlN6SG1KR1pNdlVyZlcybngzeG4xS3BwdlhBVUNSZTFpNVFNdTJnb25KeEFmRDNCVk9RRHQtWERoUGFsSkdaQUtSSEpIN1lu?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-16",
+      "source": "大紀元（自动抓取）",
+      "title": "紐約大都會特展 揭開古希臘藝術的跨文化根源 - 大紀元",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWk14VEFSY3B4NWNkUFUzNzJLamlLMm81RnJpTVU2d053OTh1cTd0LW1DYTRPOXRwTzdiTU84T05aZy1Zb05UcVZKOWdlY25oSk",
+      "kws": "前沿展览 紐約大都會特展 揭開古希臘藝術的跨文化根源 - 大紀元 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWk14VEFSY3B4NWNkUFUzNzJLamlLMm81RnJpTVU2d053OTh1cTd0LW1DYTRPOXRwTzdiTU84T05aZy1Zb05UcVZKOWdlY25oSk1nQ2dqZjNJelNPUVNNRl9R0gFnQVVfeXFMUEJqU016X1FmdzJFRk5QckR5M3A5d3UyNnI5SUQ4ZE5oZEltbi1GVURfYTYxRk52cS1HM1dtdEtuUm1fYzNIOGhPSF9vVzBJTUlwQXVibHMyRzVyc2JqYUVRR0F4OHUtTQ?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-12-04",
+      "source": "新华网（自动抓取）",
+      "title": "中国博物馆协会博物馆传播与推广专委会换届大会暨2026年年会在京召开 - 新华网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5kSHBydmRKbmFBSm1KaFpidUpKV2NhcEowLTc1eEt1cEFpNVRaQS1GOXNUaE9ZQW11YmdveV9oYjJjS0FnYW5GMEtnR0llN0NQSF",
+      "kws": "权威发言 中国博物馆协会博物馆传播与推广专委会换届大会暨2026年年会在京召开 - 新华网 新华网",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kSHBydmRKbmFBSm1KaFpidUpKV2NhcEowLTc1eEt1cEFpNVRaQS1GOXNUaE9ZQW11YmdveV9oYjJjS0FnYW5GMEtnR0llN0NQSFUxdEplLW9pcnplZlg4czdxRi1aZUlabDVTcUFkQmlsY0dJLS1qQjFJbw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-12-14",
+      "source": "ThePaper.cn（自动抓取）",
+      "title": "武威市2家博物馆加入中国博物馆协会展览交流专业委员会 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUVlxejJSQjNaS3p1aHU5OV82MVZXbEhUUHcyakxDUy1XX3N4T0h4cHFDaVJVTHAyelhsMGtsZUVLM21UM2wyRXhLT0VzTUh3ZF",
+      "kws": "权威发言 武威市2家博物馆加入中国博物馆协会展览交流专业委员会 - ThePaper.cn ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUVlxejJSQjNaS3p1aHU5OV82MVZXbEhUUHcyakxDUy1XX3N4T0h4cHFDaVJVTHAyelhsMGtsZUVLM21UM2wyRXhLT0VzTUh3ZF9HVVowSjBxWmJ5TFNYMw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-08-04",
+      "source": "黑龙江省文化和旅游厅（自动抓取）",
+      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
+      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-11-14",
+      "source": "中国新闻网（自动抓取）",
+      "title": "中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfel",
+      "kws": "权威发言 中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfelhlLUlZTExyNEZxYnhkMS1Ia3pwaTg1TDBWUA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-08-12",
+      "source": "上观新闻（自动抓取）",
+      "title": "部分博物馆出现停电、空调瘫痪等情况，国家文物局发布紧急通知 - 上观新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2WndJMzIwNVYwYUVPc3poZzEyaC1vQmJJcVJyeGR3Uzk4REkybVBQeEN0ak1PeFg5VWxPNloyc19zVmxqTlBvdFNJWV9sTS1sZl",
+      "kws": "权威发言 部分博物馆出现停电、空调瘫痪等情况，国家文物局发布紧急通知 - 上观新闻 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2WndJMzIwNVYwYUVPc3poZzEyaC1vQmJJcVJyeGR3Uzk4REkybVBQeEN0ak1PeFg5VWxPNloyc19zVmxqTlBvdFNJWV9sTS1sZldNQ3BOak4zcWc?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-03",
+      "source": "Journal of Innovation Economics & Management（自动抓取）",
+      "title": "A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence",
+      "summary": "国际最新博物馆学研究论文 · 作者：Federica Antonaglia, Benedetta Parenti, Giuseppe Lucio Gaeta，收录于 Journal of Innovation Economics & Management。点击查看论文原文与摘要。",
+      "kws": "学术研究 A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence Journal of Innovation Economics & Management 国际 论文",
+      "url": "https://doi.org/10.3917/e.jie.pr2.0219",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-01",
+      "source": "Archive of research processes and output produced by RCA (Royal College of Art)（自动抓取）",
+      "title": "Softness is power: A feminist discussion and subversion of softness",
+      "summary": "国际最新博物馆学研究论文 · 作者：Freddie Robins, Stephanie Snyder, Kris Cohen，收录于 Archive of research processes and output produced by RCA (Royal College of Art)。点击查看论文原文与摘要。",
+      "kws": "学术研究 Softness is power: A feminist discussion and subversion of softness Archive of research processes and output produced by RCA (Royal College of Art) 国际 论文",
+      "url": "https://researchonline.rca.ac.uk/6666/1/Freddie_Robins_Softness_is_Power_.pdf",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "TRANSFORMING THE DARK TOURISM POTENTIAL IN AZERBAIJAN INTO SUSTAINABLE TOURISM REVENUE",
+      "summary": "国际最新博物馆学研究论文 · 作者：Alig BAGHİROV, Sakina Babashova, Ilgar SEYFULLAYEV，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 TRANSFORMING THE DARK TOURISM POTENTIAL IN AZERBAIJAN INTO SUSTAINABLE TOURISM REVENUE GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68427-1908",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "SPATIAL DISPARITIES IN CULTURAL TOURISM: A MULTIDIMENSIONAL ANALYSIS OF MUSEUM ATTENDANCE DYNAMICS IN BULGARIA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Мария Врачовска, Olga Mancheva-Ali，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 SPATIAL DISPARITIES IN CULTURAL TOURISM: A MULTIDIMENSIONAL ANALYSIS OF MUSEUM ATTENDANCE DYNAMICS IN BULGARIA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68450-1931",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "ENHANCING THE RESILIENCE OF CULTURAL DESTINATIONS THROUGH AI-BASED IMMERSIVE EDU-HERITAGE TOURISM: A CASE STUDY OF KASEPUHAN PALACE, CIREBON INDONESIA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ersy Ervina, Guntur Prabawa Kusuma, Rickman Roedavan，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 ENHANCING THE RESILIENCE OF CULTURAL DESTINATIONS THROUGH AI-BASED IMMERSIVE EDU-HERITAGE TOURISM: A CASE STUDY OF KASEPUHAN PALACE, CIREBON INDONESIA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68458-1939",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "TOURIST AND RECREATIONAL POTENTIAL AND OPPORTUNITIES OF TARBAGATAI NATIONAL PARK, KAZAKHSTAN",
+      "summary": "国际最新博物馆学研究论文 · 作者：Nurzhan ABISHOV, R. Agybetova, Zhuldyzay KISHKENBAYEVA，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 TOURIST AND RECREATIONAL POTENTIAL AND OPPORTUNITIES OF TARBAGATAI NATIONAL PARK, KAZAKHSTAN GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68468-1949",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "EXPERIENCE ECONOMY AS A CATALYST FOR SUSTAINABLE GEOSITE TOURISM: SERVICE DESIGN MECHANISMS IN THE DUNHUANG DESTINATION SYSTEM, CHINA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ping Qin, Heng Zhang, Atithep Chaetnalao，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 EXPERIENCE ECONOMY AS A CATALYST FOR SUSTAINABLE GEOSITE TOURISM: SERVICE DESIGN MECHANISMS IN THE DUNHUANG DESTINATION SYSTEM, CHINA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68423-1904",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "FACTORS INFLUENCING THE PURCHASE CONTINUANCE USAGE OF DIGITAL TOURISM PLATFORMS: AN INTEGRATED MODEL",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ayat Mazin Almahmoud, Ayman Ahmad Abu Haija, Hadeel Boshmaf，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 FACTORS INFLUENCING THE PURCHASE CONTINUANCE USAGE OF DIGITAL TOURISM PLATFORMS: AN INTEGRATED MODEL GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68425-1906",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "HYPERMODERN AUTHENTICITY: LUXURY TOURISM IN RAPIDLY CHANGING DESTINATIONS",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ahmed Abuelnasr, Ridha SHABOUH，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 HYPERMODERN AUTHENTICITY: LUXURY TOURISM IN RAPIDLY CHANGING DESTINATIONS GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68459-1940",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "Word and Text - A Journal of Literary Studies and Linguistics（自动抓取）",
+      "title": "Posthumanism, Politics, Democracy: Quick Thoughts on (De/Re)Constructions of the Future",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ivan Callus，收录于 Word and Text - A Journal of Literary Studies and Linguistics。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 Posthumanism, Politics, Democracy: Quick Thoughts on (De/Re)Constructions of the Future Word and Text - A Journal of Literary Studies and Linguistics 国际 论文",
+      "url": "https://doi.org/10.51865/jlsl.2026.06",
+      "auto": true
+    }
+  ]
+}
