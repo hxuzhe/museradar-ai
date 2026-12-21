@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:24:48.409Z",
+  "updatedAt": "2026-12-21T06:55:42.538Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,6 +113,16 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-21",
+      "source": "中国新闻网（自动抓取）",
+      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 中国新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBuY2NBdF9vQjh5ZUJQYTg1bDNRVFBfeVc4Z1E4S2Z5V0FwTHZVamtZMTJLSVlrZm5OZzJzTjVqanJKNFBXa0ltODZ1bzVKRDhHWE",
+      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 中国新闻网 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuY2NBdF9vQjh5ZUJQYTg1bDNRVFBfeVc4Z1E4S2Z5V0FwTHZVamtZMTJLSVlrZm5OZzJzTjVqanJKNFBXa0ltODZ1bzVKRDhHWE1NaTFLQ0JpVzdOX3VXdlBFWjdTTzcyTmc?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-15",
       "source": "Sohu（自动抓取）",
       "title": "从校园观云到博物馆策展，上海小学生这样学气象 - Sohu",
@@ -143,32 +153,22 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-15",
-      "source": "红网（自动抓取）",
-      "title": "湘博重磅特展 “地球之灵” 开启预展 超多海外文物首次来到中国 - 红网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOUx0cXktTUFkT2VuLU0tMVdYTkxJZmxCbU5NakVSSlY1X2tQWTV0VVpnNmZZWlhGa05ONXR0Y2pnQ0w0dnZmYUZkeHBldjY3QS",
-      "kws": "前沿展览 湘博重磅特展 “地球之灵” 开启预展 超多海外文物首次来到中国 - 红网 红网",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOUx0cXktTUFkT2VuLU0tMVdYTkxJZmxCbU5NakVSSlY1X2tQWTV0VVpnNmZZWlhGa05ONXR0Y2pnQ0w0dnZmYUZkeHBldjY3QS1qVDBLUHFHVUtjREVfTzNMc3BlR2M?oc=5",
+      "date": "2026-12-09",
+      "source": "上海市文化和旅游局（自动抓取）",
+      "title": "年末，又一波文博新展亮相申城_文博资讯 - 上海市文化和旅游局",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVN6dF9Vc0cteFg4ZVM3YUFiVUl6QW9NdmNzNHJyVmdrQ205S29rZ09HOXlFaUhYckV5bUVTUWZEUWVqdW5yNFN3ajU1dFczNm",
+      "kws": "前沿展览 年末，又一波文博新展亮相申城_文博资讯 - 上海市文化和旅游局 上海市文化和旅游局",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVN6dF9Vc0cteFg4ZVM3YUFiVUl6QW9NdmNzNHJyVmdrQ205S29rZ09HOXlFaUhYckV5bUVTUWZEUWVqdW5yNFN3ajU1dFczNm1MOVp5c012TjRaQnZUSUNwRkpwTlRYeEE1c09IVndvLXZUVjh1bFZGdzB3cHkwaw?oc=5",
       "auto": true
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-16",
-      "source": "中国网（自动抓取）",
-      "title": "香港故宫文化博物馆\"云光万里\"特展启幕 - 中国网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pejJUYTBOZ09HSHJybG01QkFIU0plQmloYlN6SG1KR1pNdlVyZlcybngzeG4xS3BwdlhBVUNSZTFpNVFNdTJnb25KeEFmRDNCVk",
-      "kws": "前沿展览 香港故宫文化博物馆\"云光万里\"特展启幕 - 中国网 中国网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pejJUYTBOZ09HSHJybG01QkFIU0plQmloYlN6SG1KR1pNdlVyZlcybngzeG4xS3BwdlhBVUNSZTFpNVFNdTJnb25KeEFmRDNCVk9RRHQtWERoUGFsSkdaQUtSSEpIN1lu?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-16",
-      "source": "大紀元（自动抓取）",
-      "title": "紐約大都會特展 揭開古希臘藝術的跨文化根源 - 大紀元",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWk14VEFSY3B4NWNkUFUzNzJLamlLMm81RnJpTVU2d053OTh1cTd0LW1DYTRPOXRwTzdiTU84T05aZy1Zb05UcVZKOWdlY25oSk",
-      "kws": "前沿展览 紐約大都會特展 揭開古希臘藝術的跨文化根源 - 大紀元 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWk14VEFSY3B4NWNkUFUzNzJLamlLMm81RnJpTVU2d053OTh1cTd0LW1DYTRPOXRwTzdiTU84T05aZy1Zb05UcVZKOWdlY25oSk1nQ2dqZjNJelNPUVNNRl9R0gFnQVVfeXFMUEJqU016X1FmdzJFRk5QckR5M3A5d3UyNnI5SUQ4ZE5oZEltbi1GVURfYTYxRk52cS1HM1dtdEtuUm1fYzNIOGhPSF9vVzBJTUlwQXVibHMyRzVyc2JqYUVRR0F4OHUtTQ?oc=5",
+      "date": "2026-11-29",
+      "source": "央视网（自动抓取）",
+      "title": "妇好鸮尊亮相殷墟博物馆特展 - 央视网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE91MFBMM3pRUGRPa3NhandnVFBoTm9HcUJfdXp4d1V5UHlOb0RJU1UzMENZc2NBQXFodTNrRFJHcjVaTDZ2TmhJZXliR3hoODFKUm",
+      "kws": "前沿展览 妇好鸮尊亮相殷墟博物馆特展 - 央视网 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MFBMM3pRUGRPa3NhandnVFBoTm9HcUJfdXp4d1V5UHlOb0RJU1UzMENZc2NBQXFodTNrRFJHcjVaTDZ2TmhJZXliR3hoODFKUmRncmIyWVJjempDdjY3ZE14Vkw2OGdIc1ZxMkU5dGwwUlRkcUoxYg?oc=5",
       "auto": true
     },
     {
