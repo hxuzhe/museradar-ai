@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:55:42.538Z",
+  "updatedAt": "2026-12-22T07:20:09.498Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,12 +113,32 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-22",
+      "source": "东南网（自动抓取）",
+      "title": "“人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRn",
+      "kws": "前沿展览 “人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网 东南网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRnpza0MtcHpaeUJNa2ZuSUt6dTJ0bks0bXB4MA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-21",
       "source": "中国新闻网（自动抓取）",
-      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 中国新闻网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBuY2NBdF9vQjh5ZUJQYTg1bDNRVFBfeVc4Z1E4S2Z5V0FwTHZVamtZMTJLSVlrZm5OZzJzTjVqanJKNFBXa0ltODZ1bzVKRDhHWE",
-      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 中国新闻网 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuY2NBdF9vQjh5ZUJQYTg1bDNRVFBfeVc4Z1E4S2Z5V0FwTHZVamtZMTJLSVlrZm5OZzJzTjVqanJKNFBXa0ltODZ1bzVKRDhHWE1NaTFLQ0JpVzdOX3VXdlBFWjdTTzcyTmc?oc=5",
+      "title": "沈阳博物馆新展串联辽海三城千年史 - 中国新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNklhaTVueDVIWF9wR3hIeWZ6MTZ0Rjg5VUhJYWE3b2h2NDVqUHc5ZVF6NV9MVGUzQXoweVRWZDlwODMyWEI5cDluRzV3Q2U0OU",
+      "kws": "前沿展览 沈阳博物馆新展串联辽海三城千年史 - 中国新闻网 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNklhaTVueDVIWF9wR3hIeWZ6MTZ0Rjg5VUhJYWE3b2h2NDVqUHc5ZVF6NV9MVGUzQXoweVRWZDlwODMyWEI5cDluRzV3Q2U0OUJqZzdpYlRYbU5GR2l6eDBmaW0yeHNmaG5kZDhhRWVjY1FRVVVtLVZiVm1MU0U?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-21",
+      "source": "新浪财经_金融信息服务商（自动抓取）",
+      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经_金融信息服务商",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
+      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经_金融信息服务商 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
       "auto": true
     },
     {
@@ -129,26 +149,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rl",
       "kws": "前沿展览 从校园观云到博物馆策展，上海小学生这样学气象 - Sohu Sohu",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rlo2bFN1RGZnMG8xc1hrUGt0bFFPNnZmby1IYlU3RWR5TnY3OWdldTR2UjBrR1lRVFZhSUtHMWl3WXRXNg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-15",
-      "source": "华声在线（自动抓取）",
-      "title": "多件海外文物首次亮相中国 湖南省博物馆“地球之灵——世界玉文化展”开幕 - 华声在线",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE92blYwZ3RTS043MF9iU3JhekZoelR4dFVVLXk3bElXbS1MR2VnWUc3M2NQQXE0VHBTSHdhUWJVOWpfYUotUnRySDJFcTdhOXdRYS",
-      "kws": "前沿展览 多件海外文物首次亮相中国 湖南省博物馆“地球之灵——世界玉文化展”开幕 - 华声在线 华声在线",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92blYwZ3RTS043MF9iU3JhekZoelR4dFVVLXk3bElXbS1MR2VnWUc3M2NQQXE0VHBTSHdhUWJVOWpfYUotUnRySDJFcTdhOXdRYS1PS3ZzNDdMSkw0XzVr?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-16",
-      "source": "上观新闻（自动抓取）",
-      "title": "别让长期陈列在文博艺术展馆中“隐身” - 上观新闻",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HNmVqSklPUGl4QU1PRzFVTGlmallfQ2pWMHRvaTdDRHRLT1ZBN2dpR0xNOEpva3lMWGl4VnZfWWdjZ1ZoWmJsWFVUcGxDUTJ3LX",
-      "kws": "前沿展览 别让长期陈列在文博艺术展馆中“隐身” - 上观新闻 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HNmVqSklPUGl4QU1PRzFVTGlmallfQ2pWMHRvaTdDRHRLT1ZBN2dpR0xNOEpva3lMWGl4VnZfWWdjZ1ZoWmJsWFVUcGxDUTJ3LXhGNzNWRVFxUEpf?oc=5",
       "auto": true
     },
     {
@@ -183,22 +183,22 @@
     },
     {
       "cat": "权威发言",
+      "date": "2026-12-22",
+      "source": "手机新浪网（自动抓取）",
+      "title": "新浪网· - 手机新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSG",
+      "kws": "权威发言 新浪网· - 手机新浪网 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSGdGUkp1SXhBY2lESDZHa0Iydw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
       "date": "2026-12-14",
       "source": "ThePaper.cn（自动抓取）",
       "title": "武威市2家博物馆加入中国博物馆协会展览交流专业委员会 - ThePaper.cn",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUVlxejJSQjNaS3p1aHU5OV82MVZXbEhUUHcyakxDUy1XX3N4T0h4cHFDaVJVTHAyelhsMGtsZUVLM21UM2wyRXhLT0VzTUh3ZF",
       "kws": "权威发言 武威市2家博物馆加入中国博物馆协会展览交流专业委员会 - ThePaper.cn ThePaper.cn",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUVlxejJSQjNaS3p1aHU5OV82MVZXbEhUUHcyakxDUy1XX3N4T0h4cHFDaVJVTHAyelhsMGtsZUVLM21UM2wyRXhLT0VzTUh3ZF9HVVowSjBxWmJ5TFNYMw?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "权威发言",
-      "date": "2026-08-04",
-      "source": "黑龙江省文化和旅游厅（自动抓取）",
-      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
-      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
       "auto": true
     },
     {
@@ -213,12 +213,12 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-08-12",
-      "source": "上观新闻（自动抓取）",
-      "title": "部分博物馆出现停电、空调瘫痪等情况，国家文物局发布紧急通知 - 上观新闻",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2WndJMzIwNVYwYUVPc3poZzEyaC1vQmJJcVJyeGR3Uzk4REkybVBQeEN0ak1PeFg5VWxPNloyc19zVmxqTlBvdFNJWV9sTS1sZl",
-      "kws": "权威发言 部分博物馆出现停电、空调瘫痪等情况，国家文物局发布紧急通知 - 上观新闻 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2WndJMzIwNVYwYUVPc3poZzEyaC1vQmJJcVJyeGR3Uzk4REkybVBQeEN0ak1PeFg5VWxPNloyc19zVmxqTlBvdFNJWV9sTS1sZldNQ3BOak4zcWc?oc=5",
+      "date": "2026-08-04",
+      "source": "黑龙江省文化和旅游厅（自动抓取）",
+      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
+      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
       "auto": true
     },
     {
@@ -239,6 +239,16 @@
       "summary": "国际最新博物馆学研究论文 · 作者：Freddie Robins, Stephanie Snyder, Kris Cohen，收录于 Archive of research processes and output produced by RCA (Royal College of Art)。点击查看论文原文与摘要。",
       "kws": "学术研究 Softness is power: A feminist discussion and subversion of softness Archive of research processes and output produced by RCA (Royal College of Art) 国际 论文",
       "url": "https://researchonline.rca.ac.uk/6666/1/Freddie_Robins_Softness_is_Power_.pdf",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-01",
+      "source": "Schwabe Verlag eBooks（自动抓取）",
+      "title": "Whose Heritage? Wessen Erbe? Le patrimoine de qui? Il patrimonio di chi? - Proceedings of the International and Interdisciplinary Conference “A future for whose past?”, organised by ETH Zurich, EPFL, Netzwerk Kulturerbe Schweiz and ICOMOS Suisse",
+      "summary": "国际最新博物馆学研究论文 · 作者：Silke Langenberg, Nicola Braghieri, Florence Graezer Bideau，收录于 Schwabe Verlag eBooks。点击查看论文原文与摘要。",
+      "kws": "学术研究 Whose Heritage? Wessen Erbe? Le patrimoine de qui? Il patrimonio di chi? - Proceedings of the International and Interdisciplinary Conference “A future for whose past?”, organised by ETH Zurich, EPFL, Netzwerk Kulturerbe Schweiz and ICOMOS Suisse Schwabe Verlag eBooks 国际 论文",
+      "url": "https://doi.org/10.24894/978-3-7965-5693-7",
       "auto": true
     },
     {
@@ -269,16 +279,6 @@
       "summary": "国际最新博物馆学研究论文 · 作者：Ersy Ervina, Guntur Prabawa Kusuma, Rickman Roedavan，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
       "kws": "学术研究 ENHANCING THE RESILIENCE OF CULTURAL DESTINATIONS THROUGH AI-BASED IMMERSIVE EDU-HERITAGE TOURISM: A CASE STUDY OF KASEPUHAN PALACE, CIREBON INDONESIA GeoJournal of Tourism and Geosites 国际 论文",
       "url": "https://doi.org/10.30892/gtg.68458-1939",
-      "auto": true
-    },
-    {
-      "cat": "学术研究",
-      "date": "2026-12-31",
-      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
-      "title": "TOURIST AND RECREATIONAL POTENTIAL AND OPPORTUNITIES OF TARBAGATAI NATIONAL PARK, KAZAKHSTAN",
-      "summary": "国际最新博物馆学研究论文 · 作者：Nurzhan ABISHOV, R. Agybetova, Zhuldyzay KISHKENBAYEVA，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
-      "kws": "学术研究 TOURIST AND RECREATIONAL POTENTIAL AND OPPORTUNITIES OF TARBAGATAI NATIONAL PARK, KAZAKHSTAN GeoJournal of Tourism and Geosites 国际 论文",
-      "url": "https://doi.org/10.30892/gtg.68468-1949",
       "auto": true
     },
     {
