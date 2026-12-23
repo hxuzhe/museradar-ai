@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:20:09.498Z",
+  "updatedAt": "2026-12-23T06:54:18.462Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,62 +113,62 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-23",
+      "source": "汽车之家（自动抓取）",
+      "title": "【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SN2hhdmgyTzJMNmxjVnZ0ZThFMmw2TzE4MDYxQXNjclhiMzB1NTIwRnBObFg5RVgteUhXbTVjdi03MHYtOHVDYnlnMUdTMDUxRz",
+      "kws": "前沿展览 【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SN2hhdmgyTzJMNmxjVnZ0ZThFMmw2TzE4MDYxQXNjclhiMzB1NTIwRnBObFg5RVgteUhXbTVjdi03MHYtOHVDYnlnMUdTMDUxRzkyUHg2ZWRmams?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-22",
+      "source": "辽宁新闻网（自动抓取）",
+      "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0",
+      "kws": "前沿展览 沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网 辽宁新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0VrcV9yNWNVUkhoeE1JT1c2OW9FSUJZZXc?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-22",
+      "source": "央广网（自动抓取）",
+      "title": "晋碑观止——山西碑刻艺术特展在太原市博物馆开幕 - 央广网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE0yeG03cEx1QlAyOHprTXBNZkR4dEhOS2VzanRSaGRlblhjVEhhY2haNDZJeUtndVN5bjRoVFBSd2dweXJTQjU4MmtwYkdFc2ZRZ0",
+      "kws": "前沿展览 晋碑观止——山西碑刻艺术特展在太原市博物馆开幕 - 央广网 央广网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yeG03cEx1QlAyOHprTXBNZkR4dEhOS2VzanRSaGRlblhjVEhhY2haNDZJeUtndVN5bjRoVFBSd2dweXJTQjU4MmtwYkdFc2ZRZ0pWTUN6Sm9rbWhBSFFRSXFtT2NnUzBXZzdrMw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-21",
+      "source": "新浪财经（自动抓取）",
+      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
+      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-22",
+      "source": "凤凰网（自动抓取）",
+      "title": "新展来了！沈阳博物馆建馆五周年暨“三阳开泰——从襄平到盛京”展览启幕 - 凤凰网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WLU5sT05TTjBtVks1RVBzdFlLS3R5WTlJUUpKLU5GZHUwUGkzZGVwVXA5dVhqOEIxZUZ6RTdxMEdGLXNzbDdYSWNiWmg?oc=5\" ",
+      "kws": "前沿展览 新展来了！沈阳博物馆建馆五周年暨“三阳开泰——从襄平到盛京”展览启幕 - 凤凰网 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WLU5sT05TTjBtVks1RVBzdFlLS3R5WTlJUUpKLU5GZHUwUGkzZGVwVXA5dVhqOEIxZUZ6RTdxMEdGLXNzbDdYSWNiWmg?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-22",
       "source": "东南网（自动抓取）",
       "title": "“人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRn",
       "kws": "前沿展览 “人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网 东南网",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRnpza0MtcHpaeUJNa2ZuSUt6dTJ0bks0bXB4MA?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-21",
-      "source": "中国新闻网（自动抓取）",
-      "title": "沈阳博物馆新展串联辽海三城千年史 - 中国新闻网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNklhaTVueDVIWF9wR3hIeWZ6MTZ0Rjg5VUhJYWE3b2h2NDVqUHc5ZVF6NV9MVGUzQXoweVRWZDlwODMyWEI5cDluRzV3Q2U0OU",
-      "kws": "前沿展览 沈阳博物馆新展串联辽海三城千年史 - 中国新闻网 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNklhaTVueDVIWF9wR3hIeWZ6MTZ0Rjg5VUhJYWE3b2h2NDVqUHc5ZVF6NV9MVGUzQXoweVRWZDlwODMyWEI5cDluRzV3Q2U0OUJqZzdpYlRYbU5GR2l6eDBmaW0yeHNmaG5kZDhhRWVjY1FRVVVtLVZiVm1MU0U?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-21",
-      "source": "新浪财经_金融信息服务商（自动抓取）",
-      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经_金融信息服务商",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
-      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经_金融信息服务商 新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-15",
-      "source": "Sohu（自动抓取）",
-      "title": "从校园观云到博物馆策展，上海小学生这样学气象 - Sohu",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rl",
-      "kws": "前沿展览 从校园观云到博物馆策展，上海小学生这样学气象 - Sohu Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0s5WnBlXzB6LXhYWGh3WFpERWJsRnlBMXVNZzBaRWZ4TnJqc3BwdmFsREJGUjVyZ0dvb2I0cmhDSFZ1WVNyaERQZTdrRXQ2Rlo2bFN1RGZnMG8xc1hrUGt0bFFPNnZmby1IYlU3RWR5TnY3OWdldTR2UjBrR1lRVFZhSUtHMWl3WXRXNg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-09",
-      "source": "上海市文化和旅游局（自动抓取）",
-      "title": "年末，又一波文博新展亮相申城_文博资讯 - 上海市文化和旅游局",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVN6dF9Vc0cteFg4ZVM3YUFiVUl6QW9NdmNzNHJyVmdrQ205S29rZ09HOXlFaUhYckV5bUVTUWZEUWVqdW5yNFN3ajU1dFczNm",
-      "kws": "前沿展览 年末，又一波文博新展亮相申城_文博资讯 - 上海市文化和旅游局 上海市文化和旅游局",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVN6dF9Vc0cteFg4ZVM3YUFiVUl6QW9NdmNzNHJyVmdrQ205S29rZ09HOXlFaUhYckV5bUVTUWZEUWVqdW5yNFN3ajU1dFczNm1MOVp5c012TjRaQnZUSUNwRkpwTlRYeEE1c09IVndvLXZUVjh1bFZGdzB3cHkwaw?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-11-29",
-      "source": "央视网（自动抓取）",
-      "title": "妇好鸮尊亮相殷墟博物馆特展 - 央视网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE91MFBMM3pRUGRPa3NhandnVFBoTm9HcUJfdXp4d1V5UHlOb0RJU1UzMENZc2NBQXFodTNrRFJHcjVaTDZ2TmhJZXliR3hoODFKUm",
-      "kws": "前沿展览 妇好鸮尊亮相殷墟博物馆特展 - 央视网 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MFBMM3pRUGRPa3NhandnVFBoTm9HcUJfdXp4d1V5UHlOb0RJU1UzMENZc2NBQXFodTNrRFJHcjVaTDZ2TmhJZXliR3hoODFKUmRncmIyWVJjempDdjY3ZE14Vkw2OGdIc1ZxMkU5dGwwUlRkcUoxYg?oc=5",
       "auto": true
     },
     {
@@ -183,16 +183,6 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-12-22",
-      "source": "手机新浪网（自动抓取）",
-      "title": "新浪网· - 手机新浪网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSG",
-      "kws": "权威发言 新浪网· - 手机新浪网 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSGdGUkp1SXhBY2lESDZHa0Iydw?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "权威发言",
       "date": "2026-12-14",
       "source": "ThePaper.cn（自动抓取）",
       "title": "武威市2家博物馆加入中国博物馆协会展览交流专业委员会 - ThePaper.cn",
@@ -203,22 +193,32 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-11-14",
-      "source": "中国新闻网（自动抓取）",
-      "title": "中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfel",
-      "kws": "权威发言 中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfelhlLUlZTExyNEZxYnhkMS1Ia3pwaTg1TDBWUA?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "权威发言",
       "date": "2026-08-04",
       "source": "黑龙江省文化和旅游厅（自动抓取）",
       "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
       "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-12-22",
+      "source": "手机新浪网（自动抓取）",
+      "title": "新浪网· - 手机新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSG",
+      "kws": "权威发言 新浪网· - 手机新浪网 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSGdGUkp1SXhBY2lESDZHa0Iydw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-11-14",
+      "source": "中国新闻网（自动抓取）",
+      "title": "中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfel",
+      "kws": "权威发言 中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfelhlLUlZTExyNEZxYnhkMS1Ia3pwaTg1TDBWUA?oc=5",
       "auto": true
     },
     {
