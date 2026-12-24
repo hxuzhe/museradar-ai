@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:54:18.462Z",
+  "updatedAt": "2026-12-24T07:03:47.033Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,16 +113,6 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-23",
-      "source": "汽车之家（自动抓取）",
-      "title": "【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SN2hhdmgyTzJMNmxjVnZ0ZThFMmw2TzE4MDYxQXNjclhiMzB1NTIwRnBObFg5RVgteUhXbTVjdi03MHYtOHVDYnlnMUdTMDUxRz",
-      "kws": "前沿展览 【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家 汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SN2hhdmgyTzJMNmxjVnZ0ZThFMmw2TzE4MDYxQXNjclhiMzB1NTIwRnBObFg5RVgteUhXbTVjdi03MHYtOHVDYnlnMUdTMDUxRzkyUHg2ZWRmams?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
       "date": "2026-12-22",
       "source": "辽宁新闻网（自动抓取）",
       "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
@@ -143,6 +133,26 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-23",
+      "source": "华龙网（自动抓取）",
+      "title": "视频 | 两幅油画真迹来渝首展 毕加索特展12月26日亮相三峡博物馆 - 华龙网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMmZ6OFdmT2dmRXMtUGsxM2J5M29mZGZ6c1lFWGE4MnhpVGZKeXd1ZnZBcW5WMTRuYVBCc1lSZ0cwWmFpUVVhOEFtMzJCeXFOWl",
+      "kws": "前沿展览 视频 | 两幅油画真迹来渝首展 毕加索特展12月26日亮相三峡博物馆 - 华龙网 华龙网",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMmZ6OFdmT2dmRXMtUGsxM2J5M29mZGZ6c1lFWGE4MnhpVGZKeXd1ZnZBcW5WMTRuYVBCc1lSZ0cwWmFpUVVhOEFtMzJCeXFOWlNyZ1BOVjhHRXA5VXQxd1BZNlp1ZENIbGwwOHV0MDJYVVcxNFkzcUpQTQ?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-23",
+      "source": "ThePaper.cn（自动抓取）",
+      "title": "上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dT",
+      "kws": "前沿展览 上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dTg2ZXNYajhQR09ZNmtwMg?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-21",
       "source": "新浪财经（自动抓取）",
       "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经",
@@ -159,16 +169,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WLU5sT05TTjBtVks1RVBzdFlLS3R5WTlJUUpKLU5GZHUwUGkzZGVwVXA5dVhqOEIxZUZ6RTdxMEdGLXNzbDdYSWNiWmg?oc=5\" ",
       "kws": "前沿展览 新展来了！沈阳博物馆建馆五周年暨“三阳开泰——从襄平到盛京”展览启幕 - 凤凰网 凤凰网",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WLU5sT05TTjBtVks1RVBzdFlLS3R5WTlJUUpKLU5GZHUwUGkzZGVwVXA5dVhqOEIxZUZ6RTdxMEdGLXNzbDdYSWNiWmg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-22",
-      "source": "东南网（自动抓取）",
-      "title": "“人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRn",
-      "kws": "前沿展览 “人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教 - 东南网 东南网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRnpza0MtcHpaeUJNa2ZuSUt6dTJ0bks0bXB4MA?oc=5",
       "auto": true
     },
     {
