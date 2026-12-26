@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:25:56.893Z",
-  "liveSourcesSucceeded": 2,
+  "updatedAt": "2026-12-26T06:59:31.113Z",
+  "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
     {
@@ -113,12 +113,32 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-25",
+      "source": "新京报（自动抓取）",
+      "title": "“马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1",
+      "kws": "前沿展览 “马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1Vrb1hMUzhDTGhIUWN1M3NFUDA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-22",
       "source": "辽宁新闻网（自动抓取）",
       "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0",
       "kws": "前沿展览 沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网 辽宁新闻网",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0VrcV9yNWNVUkhoeE1JT1c2OW9FSUJZZXc?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-25",
+      "source": "搜狐网（自动抓取）",
+      "title": "“走了这么远的路，辛苦了。”——国家博物馆这个新展真的感慨万千 - 搜狐网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVIxZWoyS1Q5bzgtSmllUl82aUdpdFJlRTFjYi01b1kyT1d5aVV3TWVCZXI0eldZTlEwVWxLSUxQT2RLa1BBQW1ScHNQQUxFNX",
+      "kws": "前沿展览 “走了这么远的路，辛苦了。”——国家博物馆这个新展真的感慨万千 - 搜狐网 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVIxZWoyS1Q5bzgtSmllUl82aUdpdFJlRTFjYi01b1kyT1d5aVV3TWVCZXI0eldZTlEwVWxLSUxQT2RLa1BBQW1ScHNQQUxFNXE2WnhTQjdYbXllZ2JpRkJBaVVKWEIxUUNDdzl5ajVNM1E1a292NVBpSmVwTHFZdzBsVEpVZW4wNF9YTQ?oc=5",
       "auto": true
     },
     {
@@ -134,16 +154,6 @@
     {
       "cat": "前沿展览",
       "date": "2026-12-23",
-      "source": "ThePaper.cn（自动抓取）",
-      "title": "上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dT",
-      "kws": "前沿展览 上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dTg2ZXNYajhQR09ZNmtwMg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-23",
       "source": "华龙网（自动抓取）",
       "title": "视频 | 两幅油画真迹来渝首展 毕加索特展12月26日亮相三峡博物馆 - 华龙网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMmZ6OFdmT2dmRXMtUGsxM2J5M29mZGZ6c1lFWGE4MnhpVGZKeXd1ZnZBcW5WMTRuYVBCc1lSZ0cwWmFpUVVhOEFtMzJCeXFOWl",
@@ -153,22 +163,12 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-21",
-      "source": "新浪财经（自动抓取）",
-      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
-      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-24",
-      "source": "汽车之家（自动抓取）",
-      "title": "【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZnZ3V0tIQk9XRGJ6OXYxai1vRHdKYXFqejdRUlBER2ZaZWhQRktFaVhVQjduVXlxSzlhQ2QwQnAtdFctM1VnWDNRQmIwRWpIaV",
-      "kws": "前沿展览 【视频】德国大众博物馆看布加迪特展挑战速度极限创辉煌战绩 - 汽车之家 汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZnZ3V0tIQk9XRGJ6OXYxai1vRHdKYXFqejdRUlBER2ZaZWhQRktFaVhVQjduVXlxSzlhQ2QwQnAtdFctM1VnWDNRQmIwRWpIaVFqb3NuNHRZbDBubXc?oc=5",
+      "date": "2026-12-23",
+      "source": "ThePaper.cn（自动抓取）",
+      "title": "上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dT",
+      "kws": "前沿展览 上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dTg2ZXNYajhQR09ZNmtwMg?oc=5",
       "auto": true
     },
     {
@@ -193,16 +193,6 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-08-04",
-      "source": "黑龙江省文化和旅游厅（自动抓取）",
-      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
-      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "权威发言",
       "date": "2026-12-22",
       "source": "手机新浪网（自动抓取）",
       "title": "新浪网· - 手机新浪网",
@@ -219,6 +209,116 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfel",
       "kws": "权威发言 中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网 中国新闻网",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfelhlLUlZTExyNEZxYnhkMS1Ia3pwaTg1TDBWUA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "权威发言",
+      "date": "2026-08-04",
+      "source": "黑龙江省文化和旅游厅（自动抓取）",
+      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
+      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-03",
+      "source": "Journal of Innovation Economics & Management（自动抓取）",
+      "title": "A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence",
+      "summary": "国际最新博物馆学研究论文 · 作者：Federica Antonaglia, Benedetta Parenti, Giuseppe Lucio Gaeta，收录于 Journal of Innovation Economics & Management。点击查看论文原文与摘要。",
+      "kws": "学术研究 A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence Journal of Innovation Economics & Management 国际 论文",
+      "url": "https://doi.org/10.3917/e.jie.pr2.0219",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-01",
+      "source": "Archive of research processes and output produced by RCA (Royal College of Art)（自动抓取）",
+      "title": "Softness is power: A feminist discussion and subversion of softness",
+      "summary": "国际最新博物馆学研究论文 · 作者：Freddie Robins, Stephanie Snyder, Kris Cohen，收录于 Archive of research processes and output produced by RCA (Royal College of Art)。点击查看论文原文与摘要。",
+      "kws": "学术研究 Softness is power: A feminist discussion and subversion of softness Archive of research processes and output produced by RCA (Royal College of Art) 国际 论文",
+      "url": "https://researchonline.rca.ac.uk/6666/1/Freddie_Robins_Softness_is_Power_.pdf",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2027-01-01",
+      "source": "Schwabe Verlag eBooks（自动抓取）",
+      "title": "Whose Heritage? Wessen Erbe? Le patrimoine de qui? Il patrimonio di chi? - Proceedings of the International and Interdisciplinary Conference “A future for whose past?”, organised by ETH Zurich, EPFL, Netzwerk Kulturerbe Schweiz and ICOMOS Suisse",
+      "summary": "国际最新博物馆学研究论文 · 作者：Silke Langenberg, Nicola Braghieri, Florence Graezer Bideau，收录于 Schwabe Verlag eBooks。点击查看论文原文与摘要。",
+      "kws": "学术研究 Whose Heritage? Wessen Erbe? Le patrimoine de qui? Il patrimonio di chi? - Proceedings of the International and Interdisciplinary Conference “A future for whose past?”, organised by ETH Zurich, EPFL, Netzwerk Kulturerbe Schweiz and ICOMOS Suisse Schwabe Verlag eBooks 国际 论文",
+      "url": "https://doi.org/10.24894/978-3-7965-5693-7",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "TRANSFORMING THE DARK TOURISM POTENTIAL IN AZERBAIJAN INTO SUSTAINABLE TOURISM REVENUE",
+      "summary": "国际最新博物馆学研究论文 · 作者：Alig BAGHİROV, Sakina Babashova, Ilgar SEYFULLAYEV，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 TRANSFORMING THE DARK TOURISM POTENTIAL IN AZERBAIJAN INTO SUSTAINABLE TOURISM REVENUE GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68427-1908",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "SPATIAL DISPARITIES IN CULTURAL TOURISM: A MULTIDIMENSIONAL ANALYSIS OF MUSEUM ATTENDANCE DYNAMICS IN BULGARIA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Мария Врачовска, Olga Mancheva-Ali，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 SPATIAL DISPARITIES IN CULTURAL TOURISM: A MULTIDIMENSIONAL ANALYSIS OF MUSEUM ATTENDANCE DYNAMICS IN BULGARIA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68450-1931",
+      "auto": true
+    },
+    {
+      "cat": "学术研究",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "ENHANCING THE RESILIENCE OF CULTURAL DESTINATIONS THROUGH AI-BASED IMMERSIVE EDU-HERITAGE TOURISM: A CASE STUDY OF KASEPUHAN PALACE, CIREBON INDONESIA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ersy Ervina, Guntur Prabawa Kusuma, Rickman Roedavan，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "学术研究 ENHANCING THE RESILIENCE OF CULTURAL DESTINATIONS THROUGH AI-BASED IMMERSIVE EDU-HERITAGE TOURISM: A CASE STUDY OF KASEPUHAN PALACE, CIREBON INDONESIA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68458-1939",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "EXPERIENCE ECONOMY AS A CATALYST FOR SUSTAINABLE GEOSITE TOURISM: SERVICE DESIGN MECHANISMS IN THE DUNHUANG DESTINATION SYSTEM, CHINA",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ping Qin, Heng Zhang, Atithep Chaetnalao，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 EXPERIENCE ECONOMY AS A CATALYST FOR SUSTAINABLE GEOSITE TOURISM: SERVICE DESIGN MECHANISMS IN THE DUNHUANG DESTINATION SYSTEM, CHINA GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68423-1904",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "FACTORS INFLUENCING THE PURCHASE CONTINUANCE USAGE OF DIGITAL TOURISM PLATFORMS: AN INTEGRATED MODEL",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ayat Mazin Almahmoud, Ayman Ahmad Abu Haija, Hadeel Boshmaf，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 FACTORS INFLUENCING THE PURCHASE CONTINUANCE USAGE OF DIGITAL TOURISM PLATFORMS: AN INTEGRATED MODEL GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68425-1906",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "GeoJournal of Tourism and Geosites（自动抓取）",
+      "title": "HYPERMODERN AUTHENTICITY: LUXURY TOURISM IN RAPIDLY CHANGING DESTINATIONS",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ahmed Abuelnasr, Ridha SHABOUH，收录于 GeoJournal of Tourism and Geosites。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 HYPERMODERN AUTHENTICITY: LUXURY TOURISM IN RAPIDLY CHANGING DESTINATIONS GeoJournal of Tourism and Geosites 国际 论文",
+      "url": "https://doi.org/10.30892/gtg.68459-1940",
+      "auto": true
+    },
+    {
+      "cat": "AI与数字策展",
+      "date": "2026-12-31",
+      "source": "Word and Text - A Journal of Literary Studies and Linguistics（自动抓取）",
+      "title": "Posthumanism, Politics, Democracy: Quick Thoughts on (De/Re)Constructions of the Future",
+      "summary": "国际最新博物馆学研究论文 · 作者：Ivan Callus，收录于 Word and Text - A Journal of Literary Studies and Linguistics。点击查看论文原文与摘要。",
+      "kws": "AI与数字策展 Posthumanism, Politics, Democracy: Quick Thoughts on (De/Re)Constructions of the Future Word and Text - A Journal of Literary Studies and Linguistics 国际 论文",
+      "url": "https://doi.org/10.51865/jlsl.2026.06",
       "auto": true
     }
   ]
