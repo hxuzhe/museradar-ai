@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:59:31.113Z",
+  "updatedAt": "2026-12-27T06:52:27.107Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,16 +113,6 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-25",
-      "source": "新京报（自动抓取）",
-      "title": "“马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1",
-      "kws": "前沿展览 “马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1Vrb1hMUzhDTGhIUWN1M3NFUDA?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
       "date": "2026-12-22",
       "source": "辽宁新闻网（自动抓取）",
       "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
@@ -133,12 +123,12 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-25",
-      "source": "搜狐网（自动抓取）",
-      "title": "“走了这么远的路，辛苦了。”——国家博物馆这个新展真的感慨万千 - 搜狐网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVIxZWoyS1Q5bzgtSmllUl82aUdpdFJlRTFjYi01b1kyT1d5aVV3TWVCZXI0eldZTlEwVWxLSUxQT2RLa1BBQW1ScHNQQUxFNX",
-      "kws": "前沿展览 “走了这么远的路，辛苦了。”——国家博物馆这个新展真的感慨万千 - 搜狐网 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVIxZWoyS1Q5bzgtSmllUl82aUdpdFJlRTFjYi01b1kyT1d5aVV3TWVCZXI0eldZTlEwVWxLSUxQT2RLa1BBQW1ScHNQQUxFNXE2WnhTQjdYbXllZ2JpRkJBaVVKWEIxUUNDdzl5ajVNM1E1a292NVBpSmVwTHFZdzBsVEpVZW4wNF9YTQ?oc=5",
+      "date": "2026-12-26",
+      "source": "新京报（自动抓取）",
+      "title": "首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUH",
+      "kws": "前沿展览 首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUHdMQ3RsWmVMN3dYYzUxYV9rNXE?oc=5",
       "auto": true
     },
     {
@@ -172,6 +162,16 @@
       "auto": true
     },
     {
+      "cat": "前沿展览",
+      "date": "2026-12-21",
+      "source": "新浪财经（自动抓取）",
+      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
+      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
+      "auto": true
+    },
+    {
       "cat": "权威发言",
       "date": "2026-12-04",
       "source": "新华网（自动抓取）",
@@ -193,12 +193,12 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-12-22",
-      "source": "手机新浪网（自动抓取）",
-      "title": "新浪网· - 手机新浪网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSG",
-      "kws": "权威发言 新浪网· - 手机新浪网 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NC12cU9kUGlIbXZwUEpVejEwbV9tZklsZGtJQ0tla0hkUWx1RGN0YjRic1hpcXlBU0JfdV9pR19qYzBXMTNHeG81bV9Bb1lfSGdGUkp1SXhBY2lESDZHa0Iydw?oc=5",
+      "date": "2026-08-04",
+      "source": "黑龙江省文化和旅游厅（自动抓取）",
+      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
+      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
       "auto": true
     },
     {
@@ -213,12 +213,12 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-08-04",
-      "source": "黑龙江省文化和旅游厅（自动抓取）",
-      "title": "中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQW",
-      "kws": "权威发言 中国博物馆协会纪念馆专业委员会2026年主任工作会议在黑龙江省哈尔滨市召开 - 黑龙江省文化和旅游厅 黑龙江省文化和旅游厅",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yalBYV2YycUp0eEFjTVlaSm5zZ3d3ZXQwMDdfR3ZHU2RFbDdSUm95WlNieFZ3UGwtWEhXRXZqTGNac2JmczY0YlBwZzN5TVpXQWRYWVRYeVVQcXhDNUJBSzNtaENDNDBNM3B6OA?oc=5",
+      "date": "2026-08-07",
+      "source": "江苏宣传网（自动抓取）",
+      "title": "周恩来纪念地受邀参加中国博物馆协会纪念馆专委会2026年主任工作会议 - 江苏宣传网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE85Ylo2Tl96anNWNU9GS2taQzU1YnVWYk9vdUlTRXJEY1p0WFFfaHdGbFo1Mnh0Z25idWdXZDYxbVlfakdQbTA5SFBGWEI3NGdyTl",
+      "kws": "权威发言 周恩来纪念地受邀参加中国博物馆协会纪念馆专委会2026年主任工作会议 - 江苏宣传网 江苏宣传网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Ylo2Tl96anNWNU9GS2taQzU1YnVWYk9vdUlTRXJEY1p0WFFfaHdGbFo1Mnh0Z25idWdXZDYxbVlfakdQbTA5SFBGWEI3NGdyTllJcFEtRDEwekJqLWZOeENNc0JpOHdkQ0ZWaQ?oc=5",
       "auto": true
     },
     {
