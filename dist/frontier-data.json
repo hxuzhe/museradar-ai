@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:52:27.107Z",
+  "updatedAt": "2026-12-28T07:45:26.881Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,6 +113,36 @@
     },
     {
       "cat": "前沿展览",
+      "date": "2026-12-28",
+      "source": "中国经济网（自动抓取）",
+      "title": "首博特展｜258件文物展示马可·波罗眼中的元大都 - 中国经济网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMTlWNDBhakdrNzlYR0Q2ek1Rak9ldnJCX1ZGUjZPOUd5c3lWdHNnclFWQjBkWjNOVFVhUll0b2tHZmllWXFXa29JU1V5Y19VRj",
+      "kws": "前沿展览 首博特展｜258件文物展示马可·波罗眼中的元大都 - 中国经济网 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMTlWNDBhakdrNzlYR0Q2ek1Rak9ldnJCX1ZGUjZPOUd5c3lWdHNnclFWQjBkWjNOVFVhUll0b2tHZmllWXFXa29JU1V5Y19VRjdDR09ISnpiRGZ2V3JaVk9NNko0S0VmZWc?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-28",
+      "source": "新浪财经（自动抓取）",
+      "title": "首都博物馆跨年特展开幕2027年重点展览计划公布|元大都|马可·波罗|济宁市|元朝|规划_新浪新闻 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1GSWJvSGpfdHRsRTE2c2RCOWxiMDVCUU9GaWdiNVgyamxxSk5SUlI3ZzV1QzBhODd5d2hlOEhnWng4VFMwTFU1YjRsWjZnV1ZteU",
+      "kws": "前沿展览 首都博物馆跨年特展开幕2027年重点展览计划公布|元大都|马可·波罗|济宁市|元朝|规划_新浪新闻 - 新浪财经 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GSWJvSGpfdHRsRTE2c2RCOWxiMDVCUU9GaWdiNVgyamxxSk5SUlI3ZzV1QzBhODd5d2hlOEhnWng4VFMwTFU1YjRsWjZnV1ZteUZxcGtqcWdSM2xVY2JneG1JcGZJMDgweHJlb3RkZDRjalNPdnM4MnRJal9udw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-28",
+      "source": "中华网新闻（自动抓取）",
+      "title": "闵行博物馆新春特展元旦起开放 国宝级文物亮相 - 中华网新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFByaDREczgtRjA4VnhaT0RWbGQ2bDNmRjJuVHNZSFQtVDJmMXdSVS16dTRiWGNWajFEX29aRmhVck9peC0zTHY5R0pfU3RjdTJVaD",
+      "kws": "前沿展览 闵行博物馆新春特展元旦起开放 国宝级文物亮相 - 中华网新闻 中华网新闻",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByaDREczgtRjA4VnhaT0RWbGQ2bDNmRjJuVHNZSFQtVDJmMXdSVS16dTRiWGNWajFEX29aRmhVck9peC0zTHY5R0pfU3RjdTJVaDQ4NTBSWEpFMTZQc0ZGSHBUSi1yN1BlbjNUSFBSQkU?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
       "date": "2026-12-22",
       "source": "辽宁新闻网（自动抓取）",
       "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
@@ -123,52 +153,22 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-26",
+      "date": "2026-12-25",
       "source": "新京报（自动抓取）",
-      "title": "首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUH",
-      "kws": "前沿展览 首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUHdMQ3RsWmVMN3dYYzUxYV9rNXE?oc=5",
+      "title": "“马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1",
+      "kws": "前沿展览 “马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1Vrb1hMUzhDTGhIUWN1M3NFUDA?oc=5",
       "auto": true
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-22",
-      "source": "央广网（自动抓取）",
-      "title": "晋碑观止——山西碑刻艺术特展在太原市博物馆开幕 - 央广网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE0yeG03cEx1QlAyOHprTXBNZkR4dEhOS2VzanRSaGRlblhjVEhhY2haNDZJeUtndVN5bjRoVFBSd2dweXJTQjU4MmtwYkdFc2ZRZ0",
-      "kws": "前沿展览 晋碑观止——山西碑刻艺术特展在太原市博物馆开幕 - 央广网 央广网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yeG03cEx1QlAyOHprTXBNZkR4dEhOS2VzanRSaGRlblhjVEhhY2haNDZJeUtndVN5bjRoVFBSd2dweXJTQjU4MmtwYkdFc2ZRZ0pWTUN6Sm9rbWhBSFFRSXFtT2NnUzBXZzdrMw?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-23",
-      "source": "华龙网（自动抓取）",
-      "title": "视频 | 两幅油画真迹来渝首展 毕加索特展12月26日亮相三峡博物馆 - 华龙网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMmZ6OFdmT2dmRXMtUGsxM2J5M29mZGZ6c1lFWGE4MnhpVGZKeXd1ZnZBcW5WMTRuYVBCc1lSZ0cwWmFpUVVhOEFtMzJCeXFOWl",
-      "kws": "前沿展览 视频 | 两幅油画真迹来渝首展 毕加索特展12月26日亮相三峡博物馆 - 华龙网 华龙网",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMmZ6OFdmT2dmRXMtUGsxM2J5M29mZGZ6c1lFWGE4MnhpVGZKeXd1ZnZBcW5WMTRuYVBCc1lSZ0cwWmFpUVVhOEFtMzJCeXFOWlNyZ1BOVjhHRXA5VXQxd1BZNlp1ZENIbGwwOHV0MDJYVVcxNFkzcUpQTQ?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-23",
-      "source": "ThePaper.cn（自动抓取）",
-      "title": "上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dT",
-      "kws": "前沿展览 上博新展丨 “大音希声——八大山人诞辰四百周年书画艺术大展”开放 - ThePaper.cn ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XODlBZEhULXQ5aklkYlFCRkk0UE5CbVRKQU1aeGpNYnphSy01VlNKaDRzUEdCNWg5UXZ4ejV2QW1CMDFnTFp3RE56dFlJTHd2dTg2ZXNYajhQR09ZNmtwMg?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-21",
-      "source": "新浪财经（自动抓取）",
-      "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbW",
-      "kws": "前沿展览 沈阳博物馆新展“三阳开泰”串联辽海三城千年史 - 新浪财经 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBST1FGTElBQnlTbmVTUWp5UjNuM3ZLLU15dm9QZUp6c0V1VmV4dlJwMEI3SGJudVVNa05SbEZCWlUxQUR3NU5xbmZFUG9HQkpqbWhLMExabGhfRF9ZZkUya0tBMmIzS1Q0aWZCcmxZemo5a2ZBcE9NVg?oc=5",
+      "date": "2026-12-27",
+      "source": "QQ News（自动抓取）",
+      "title": "中国动漫博物馆开新展，动漫疗愈主题展上线，展期至明年2月 - QQ News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMFBFM0VuNXFEdXFNenBBNGlndzhMREFMcEttMVhJc2d4QkE5TzJVbHJ3SGxwVExnbFZLQ1pmS1ZWMkdHT0IwaWtEcGY4SlFIN0",
+      "kws": "前沿展览 中国动漫博物馆开新展，动漫疗愈主题展上线，展期至明年2月 - QQ News QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMFBFM0VuNXFEdXFNenBBNGlndzhMREFMcEttMVhJc2d4QkE5TzJVbHJ3SGxwVExnbFZLQ1pmS1ZWMkdHT0IwaWtEcGY4SlFIN0RQQjV3?oc=5",
       "auto": true
     },
     {
