@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:38:29.581Z",
+  "updatedAt": "2026-12-31T07:43:06.306Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -114,11 +114,31 @@
     {
       "cat": "前沿展览",
       "date": "2026-12-30",
-      "source": "凤凰网（自动抓取）",
-      "title": "策展人眼中的2026：在深耕中寻找博物馆新出口 - 凤凰网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE12OHByWmw0LXJqdlVoM0dCQ21sMkpWS25odTZsMk01VTZuVzNRQWZ2bGhBME02ZlFoSjVKYVo5VGRtbWdqUVZLVjJyckY?oc=5\" ",
-      "kws": "前沿展览 策展人眼中的2026：在深耕中寻找博物馆新出口 - 凤凰网 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12OHByWmw0LXJqdlVoM0dCQ21sMkpWS25odTZsMk01VTZuVzNRQWZ2bGhBME02ZlFoSjVKYVo5VGRtbWdqUVZLVjJyckY?oc=5",
+      "source": "上观（自动抓取）",
+      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 上观",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lTU4yNjdWN0F0X0pDRWhGLUM3MXlhV1JLS19iZlpYaHM5LTZUajJoZXN0UUVjaXdSTGlGZXVBa3hvQ0s1aW1lUjB1VjlRU0JaUF",
+      "kws": "前沿展览 博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 上观 上观",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lTU4yNjdWN0F0X0pDRWhGLUM3MXlhV1JLS19iZlpYaHM5LTZUajJoZXN0UUVjaXdSTGlGZXVBa3hvQ0s1aW1lUjB1VjlRU0JaUFo5a2ZlQmc5MkxN?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-30",
+      "source": "新华网（自动抓取）",
+      "title": "看展丨策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZzWWdFMl9NV3dYcl9Sb1lLbEl5YkVIX0N6T2dycXYxMkZGVHJkS3VvUHpNRzdUc245SzZJSkFFSmFBdUw0OTVjazM2RkJ2Mj",
+      "kws": "前沿展览 看展丨策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZzWWdFMl9NV3dYcl9Sb1lLbEl5YkVIX0N6T2dycXYxMkZGVHJkS3VvUHpNRzdUc245SzZJSkFFSmFBdUw0OTVjazM2RkJ2MjhWODlEaDhLSUpYdDJWaFR2SVg3Zy1vSlZoNGpGYXg1c1lZYnNaNlhLbUp0V0QwUXZJbw?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-30",
+      "source": "京报网（自动抓取）",
+      "title": "首博三大新展同开迎新年，为市民端上假期文化大餐 - 京报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBJZjRCeThId2NTaHlfeFZOTkZXR2pYdFNUM2xaalI5dTFDNWVVNEFaVlpUMWxLU29YRnd0Z2FyTmdaTHlCcC1yVlJETnp5cWk2V0",
+      "kws": "前沿展览 首博三大新展同开迎新年，为市民端上假期文化大餐 - 京报网 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJZjRCeThId2NTaHlfeFZOTkZXR2pYdFNUM2xaalI5dTFDNWVVNEFaVlpUMWxLU29YRnd0Z2FyTmdaTHlCcC1yVlJETnp5cWk2V0l0d09fRnA5WWJyRDNrTGZIZnlOMms3WEZNSHhWTlBfUQ?oc=5",
       "auto": true
     },
     {
@@ -143,32 +163,12 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "新京报（自动抓取）",
-      "title": "“马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1",
-      "kws": "前沿展览 “马可·波罗眼中的元大都”特展开幕，纪念元大都建城750周年 - 新京报 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTDQ1ZmxraklYTVNPMmFUZTB6djM0WFZqczZINEJVXzhQckdjTkExa3BtMDZJblJkOHBjRmxCVlBBelN2ZUI5TzRzR1NDcGU1c1Vrb1hMUzhDTGhIUWN1M3NFUDA?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-22",
-      "source": "辽宁新闻网（自动抓取）",
-      "title": "沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0",
-      "kws": "前沿展览 沈阳博物馆新展串联辽海三城千年史 - 辽宁新闻网 辽宁新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSHdBSG9ZZURyTFdDQ0c1a1prSGZfSl85c2t4TnBhdTZ4Z1dtX29sYTU1OUZNQVNjRTFFbzdwV1l1T19kc1FxUFNWdm5Vc3A5R0VrcV9yNWNVUkhoeE1JT1c2OW9FSUJZZXc?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-27",
-      "source": "QQ News（自动抓取）",
-      "title": "中国动漫博物馆开新展，动漫疗愈主题展上线，展期至明年2月 - QQ News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMFBFM0VuNXFEdXFNenBBNGlndzhMREFMcEttMVhJc2d4QkE5TzJVbHJ3SGxwVExnbFZLQ1pmS1ZWMkdHT0IwaWtEcGY4SlFIN0",
-      "kws": "前沿展览 中国动漫博物馆开新展，动漫疗愈主题展上线，展期至明年2月 - QQ News QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMFBFM0VuNXFEdXFNenBBNGlndzhMREFMcEttMVhJc2d4QkE5TzJVbHJ3SGxwVExnbFZLQ1pmS1ZWMkdHT0IwaWtEcGY4SlFIN0RQQjV3?oc=5",
+      "title": "首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUH",
+      "kws": "前沿展览 首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUHdMQ3RsWmVMN3dYYzUxYV9rNXE?oc=5",
       "auto": true
     },
     {
