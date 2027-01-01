@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:43:06.306Z",
+  "updatedAt": "2027-01-01T07:52:54.423Z",
   "liveSourcesSucceeded": 4,
   "totalSources": 5,
   "items": [
@@ -113,22 +113,52 @@
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-30",
-      "source": "上观（自动抓取）",
-      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 上观",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lTU4yNjdWN0F0X0pDRWhGLUM3MXlhV1JLS19iZlpYaHM5LTZUajJoZXN0UUVjaXdSTGlGZXVBa3hvQ0s1aW1lUjB1VjlRU0JaUF",
-      "kws": "前沿展览 博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 上观 上观",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lTU4yNjdWN0F0X0pDRWhGLUM3MXlhV1JLS19iZlpYaHM5LTZUajJoZXN0UUVjaXdSTGlGZXVBa3hvQ0s1aW1lUjB1VjlRU0JaUFo5a2ZlQmc5MkxN?oc=5",
+      "date": "2027-01-01",
+      "source": "搜狐网（自动抓取）",
+      "title": "津沽育贤：天津博物馆推出新展讲述李叔同成长之路 - 搜狐网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXlQTUtFR1BxcEMzVUZZOU5pa3FaN0dCVldFTkZyWmo4R0FxZjdWQUN1YTFfTm1RZXpGaXBTQXp5Wk82VVI3ZjZVUmt2Njl1bW",
+      "kws": "前沿展览 津沽育贤：天津博物馆推出新展讲述李叔同成长之路 - 搜狐网 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXlQTUtFR1BxcEMzVUZZOU5pa3FaN0dCVldFTkZyWmo4R0FxZjdWQUN1YTFfTm1RZXpGaXBTQXp5Wk82VVI3ZjZVUmt2Njl1bWR1WHlQbDU3b2pERUItWmZENUhVZlEtXy1ORUh2NXZVbUNudlJ2a3RVejZKN1hnVVl2d0xIX1RF?oc=5",
       "auto": true
     },
     {
       "cat": "前沿展览",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "source": "中国新闻网（自动抓取）",
+      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 中国新闻网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MdEZLWWk4QXFFaXAtWGphaENuSk1TTS0zaVp0ajVGbWtUckQtWm9PSE03UVladXZYWTRjaE1wRkdiUjNQX19wMmRJNVFTTmtmM0",
+      "kws": "前沿展览 博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴 - 中国新闻网 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MdEZLWWk4QXFFaXAtWGphaENuSk1TTS0zaVp0ajVGbWtUckQtWm9PSE03UVladXZYWTRjaE1wRkdiUjNQX19wMmRJNVFTTmtmM0h1RjdsXzBIRklDV0liMlk3RTVTMlBC?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2027-01-01",
+      "source": "腾讯新闻（自动抓取）",
+      "title": "博物馆延时开放、新展亮相 跨年夜有了打卡新去处 - 腾讯新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMlBBR2VVNEh2WEwzMDhMSlpWdXlhYTBfVzYwZnlybktKNy15Wl9mbUphN3lDbUpwYmhydGd6RDFlNEdsdVBEeFRIZWhvaTdDNX",
+      "kws": "前沿展览 博物馆延时开放、新展亮相 跨年夜有了打卡新去处 - 腾讯新闻 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMlBBR2VVNEh2WEwzMDhMSlpWdXlhYTBfVzYwZnlybktKNy15Wl9mbUphN3lDbUpwYmhydGd6RDFlNEdsdVBEeFRIZWhvaTdDNXNJdFp3?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-31",
       "source": "新华网（自动抓取）",
-      "title": "看展丨策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZzWWdFMl9NV3dYcl9Sb1lLbEl5YkVIX0N6T2dycXYxMkZGVHJkS3VvUHpNRzdUc245SzZJSkFFSmFBdUw0OTVjazM2RkJ2Mj",
-      "kws": "前沿展览 看展丨策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZzWWdFMl9NV3dYcl9Sb1lLbEl5YkVIX0N6T2dycXYxMkZGVHJkS3VvUHpNRzdUc245SzZJSkFFSmFBdUw0OTVjazM2RkJ2MjhWODlEaDhLSUpYdDJWaFR2SVg3Zy1vSlZoNGpGYXg1c1lZYnNaNlhLbUp0V0QwUXZJbw?oc=5",
+      "title": "策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2dXTmZ5NW5oc2MtQUw5b25BN3FVVWtvWG0yUjNLeFdvOXBBa1E4alNzb0Rjb1ZUeU5na0R1MjVkZm1oeVRjVFR6b1VEbWU1RD",
+      "kws": "前沿展览 策展人眼中的2026：在深耕中寻找博物馆新出口 - 新华网 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2dXTmZ5NW5oc2MtQUw5b25BN3FVVWtvWG0yUjNLeFdvOXBBa1E4alNzb0Rjb1ZUeU5na0R1MjVkZm1oeVRjVFR6b1VEbWU1RDAzQmdnMmp5bVdqek9tVG5zZkZKX1otODl6U2kwMHlGNHVmbUZmX1dOOGtUUFNFNg?oc=5",
+      "auto": true
+    },
+    {
+      "cat": "前沿展览",
+      "date": "2026-12-31",
+      "source": "紫牛新闻（自动抓取）",
+      "title": "南京城墙博物馆新展讲述朱瞻基的审美与雅趣 - 紫牛新闻",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5fMzNuOXBMZ2xiQ09DUUc2aDR3REJQZDVGbWQ2VkEySm9JWkgxMWtuS3RyQWhUb3pHM0JFLVQ0WHFLd2tQXzY1b2h3M0RORHRYUj",
+      "kws": "前沿展览 南京城墙博物馆新展讲述朱瞻基的审美与雅趣 - 紫牛新闻 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fMzNuOXBMZ2xiQ09DUUc2aDR3REJQZDVGbWQ2VkEySm9JWkgxMWtuS3RyQWhUb3pHM0JFLVQ0WHFLd2tQXzY1b2h3M0RORHRYUjFmeC0wQk1pUVBvMnkxOXZ1aHRRdGVpY3k4VGdYRXRSbm1EcWdCMDdB?oc=5",
       "auto": true
     },
     {
@@ -136,39 +166,9 @@
       "date": "2026-12-30",
       "source": "京报网（自动抓取）",
       "title": "首博三大新展同开迎新年，为市民端上假期文化大餐 - 京报网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBJZjRCeThId2NTaHlfeFZOTkZXR2pYdFNUM2xaalI5dTFDNWVVNEFaVlpUMWxLU29YRnd0Z2FyTmdaTHlCcC1yVlJETnp5cWk2V0",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRlRCaHdkMmpwbE83YUVoTUMxNGJ4RU9tWEZ5cmhmRGl5dTVoOUtxSDJTZHBNdXByVzA0cUE0UW14Y2EwRl8xV1ZqTklVQ3JaR1",
       "kws": "前沿展览 首博三大新展同开迎新年，为市民端上假期文化大餐 - 京报网 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJZjRCeThId2NTaHlfeFZOTkZXR2pYdFNUM2xaalI5dTFDNWVVNEFaVlpUMWxLU29YRnd0Z2FyTmdaTHlCcC1yVlJETnp5cWk2V0l0d09fRnA5WWJyRDNrTGZIZnlOMms3WEZNSHhWTlBfUQ?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-28",
-      "source": "中国经济网（自动抓取）",
-      "title": "首博特展｜258件文物展示马可·波罗眼中的元大都 - 中国经济网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMTlWNDBhakdrNzlYR0Q2ek1Rak9ldnJCX1ZGUjZPOUd5c3lWdHNnclFWQjBkWjNOVFVhUll0b2tHZmllWXFXa29JU1V5Y19VRj",
-      "kws": "前沿展览 首博特展｜258件文物展示马可·波罗眼中的元大都 - 中国经济网 中国经济网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMTlWNDBhakdrNzlYR0Q2ek1Rak9ldnJCX1ZGUjZPOUd5c3lWdHNnclFWQjBkWjNOVFVhUll0b2tHZmllWXFXa29JU1V5Y19VRjdDR09ISnpiRGZ2V3JaVk9NNko0S0VmZWc?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-28",
-      "source": "www.fsonline.com.cn（自动抓取）",
-      "title": "博物馆里过元旦，大湾区这些新展不容错过 | 元旦看展指南 - www.fsonline.com.cn",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWlfNmFudlY1bXg5VTNQbjhCQ1VxajhabzE2c3VDN2JzNTd5VVJHeDVrV0VJa3FXTlMzeU9BMXRqdmd2TVhtZ3NBNmhyYk1UOF",
-      "kws": "前沿展览 博物馆里过元旦，大湾区这些新展不容错过 | 元旦看展指南 - www.fsonline.com.cn www.fsonline.com.cn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWlfNmFudlY1bXg5VTNQbjhCQ1VxajhabzE2c3VDN2JzNTd5VVJHeDVrV0VJa3FXTlMzeU9BMXRqdmd2TVhtZ3NBNmhyYk1UOFZWakpSaGdZa1VCMC1Ub2VmX3EySnVNdWlvLW1DNk1OV2I0aXlxU2I0RFRoVWJ3WExxVFhVRWRq?oc=5",
-      "auto": true
-    },
-    {
-      "cat": "前沿展览",
-      "date": "2026-12-26",
-      "source": "新京报（自动抓取）",
-      "title": "首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUH",
-      "kws": "前沿展览 首博新展：两件青花凤首扁壶再聚首，《山溪水磨图》仅展出一个月 - 新京报 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZEwtMmNZbVE5Um9sSHM5MTVnTWVjOWx2ZXh6a1pKVWxLLVBEY2c0d2djcUZzY2ZpTFFiZFRfbWhYQ3VQVjRKdl9fMzNKN2lGUHdMQ3RsWmVMN3dYYzUxYV9rNXE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRlRCaHdkMmpwbE83YUVoTUMxNGJ4RU9tWEZ5cmhmRGl5dTVoOUtxSDJTZHBNdXByVzA0cUE0UW14Y2EwRl8xV1ZqTklVQ3JaR1hobHRkZ2ktM1FmZ0E?oc=5",
       "auto": true
     },
     {
@@ -193,12 +193,12 @@
     },
     {
       "cat": "权威发言",
-      "date": "2026-11-14",
-      "source": "中国新闻网（自动抓取）",
-      "title": "中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfel",
-      "kws": "权威发言 中国博物馆协会理事长：数智浪潮重塑行业 拥抱AI须把握“价值边界” - 中国新闻网 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDVHSllNYWxDaXcxajZMYmFHRUF1NlhQTGhkRWtEZnNMRmE3dVBGbm9PX2hwNnpxWGRwSmhhaG1hYW5DcDlYa1lVMUdkZkRfelhlLUlZTExyNEZxYnhkMS1Ia3pwaTg1TDBWUA?oc=5",
+      "date": "2026-12-16",
+      "source": "新京报（自动抓取）",
+      "title": "“副局长+司长+副司长”，国家文物局新闻发言人“升级” - 新京报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpUFQxOGl4LWJoSVhFRXNxcVQ4dUtpZDg1cXB5cEJnRjU3aFNSc3hKVWtBRmlfRjFvRXV5aVc2TFpDdjFjWVhXZV9FX2pZNXk0U0",
+      "kws": "权威发言 “副局长+司长+副司长”，国家文物局新闻发言人“升级” - 新京报 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpUFQxOGl4LWJoSVhFRXNxcVQ4dUtpZDg1cXB5cEJnRjU3aFNSc3hKVWtBRmlfRjFvRXV5aVc2TFpDdjFjWVhXZV9FX2pZNXk0U05TTmpBVTV1RVNIT01BVWdR?oc=5",
       "auto": true
     },
     {
